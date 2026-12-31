@@ -1,0 +1,240 @@
+{
+  "brand": "FruitFlex",
+  "tagline": "Fresh • Flexible • Feel Good",
+  "menu": {
+    "fresh_fruit_combos": [
+      {
+        "id": "combo-classic-fresh",
+        "slug": "classic-fresh",
+        "name": "Classic Fresh",
+        "ingredients": ["Apple", "Pomegranate", "Pineapple", "Guava"],
+        "sizes": [
+          { "label": "250 g", "grams": 250, "price": 129 },
+          { "label": "500 g", "grams": 500, "price": 199 }
+        ],
+        "category": "Fresh Fruit Combos",
+        "image": "/images/menu/classic-fresh/01-hero.png",
+        "alt": "Classic Fresh cut fruit combo with apple, pomegranate, pineapple, and guava in a clear tub on cream background"
+      },
+      {
+        "id": "combo-exotic-fusion",
+        "slug": "exotic-fusion",
+        "name": "Exotic Fusion",
+        "ingredients": ["Kiwi", "Dragon Fruit", "Pineapple"],
+        "sizes": [
+          { "label": "250 g", "grams": 250, "price": 179 },
+          { "label": "500 g", "grams": 500, "price": 299 }
+        ],
+        "category": "Fresh Fruit Combos",
+        "image": "/images/menu/exotic-fusion/01-hero.png",
+        "alt": "Exotic Fusion cut fruit combo with kiwi slices, dragon fruit cubes, and pineapple chunks on cream background"
+      },
+      {
+        "id": "combo-tropical-delight",
+        "slug": "tropical-delight",
+        "name": "Tropical Delight",
+        "ingredients": ["Watermelon", "Papaya", "Banana"],
+        "sizes": [
+          { "label": "250 g", "grams": 250, "price": 89 },
+          { "label": "500 g", "grams": 500, "price": 129 }
+        ],
+        "category": "Fresh Fruit Combos",
+        "image": "/images/menu/tropical-delight/01-hero.png",
+        "alt": "Tropical Delight cut fruit combo with watermelon cubes, papaya cubes, and banana slices on cream background"
+      },
+      {
+        "id": "combo-garden-fresh",
+        "slug": "garden-fresh-combo",
+        "name": "Garden Fresh",
+        "ingredients": ["Melon", "Orange", "Pomegranate"],
+        "sizes": [
+          { "label": "250 g", "grams": 250, "price": 89 },
+          { "label": "500 g", "grams": 500, "price": 139 }
+        ],
+        "category": "Fresh Fruit Combos",
+        "image": "/images/menu/garden-fresh-combo/01-hero.png",
+        "alt": "Garden Fresh cut fruit combo with melon cubes, orange segments, and pomegranate arils on cream background"
+      }
+    ],
+    "fresh_salads": [
+      {
+        "id": "salad-garden-fresh",
+        "slug": "garden-fresh-salad",
+        "name": "Garden Fresh",
+        "description": "Crisp leafy greens, cucumber, tomato, and garden-fresh crunch.",
+        "sizes": [
+          { "label": "Regular (200 g)", "grams": 200, "price": 49 },
+          { "label": "Large (300 g)", "grams": 300, "price": 65 }
+        ],
+        "category": "Fresh Salads",
+        "image": "/images/menu/garden-fresh-salad/01-hero.png",
+        "alt": "Garden Fresh salad with crisp leafy greens, cucumber, and tomato in a kraft bowl on cream background"
+      },
+      {
+        "id": "salad-chickpea-crunch",
+        "slug": "chickpea-crunch",
+        "name": "Chickpea Crunch",
+        "description": "Boiled chickpeas tossed with crisp cucumber, onion, and fresh herbs.",
+        "sizes": [
+          { "label": "Regular (200 g)", "grams": 200, "price": 50 },
+          { "label": "Large (300 g)", "grams": 300, "price": 70 }
+        ],
+        "category": "Fresh Salads",
+        "image": "/images/menu/chickpea-crunch/01-hero.png",
+        "alt": "Chickpea Crunch salad with boiled chickpeas, cucumber, onion, and fresh herbs on cream background"
+      },
+      {
+        "id": "salad-corn-pea-garden-crunch",
+        "slug": "corn-pea-garden-crunch",
+        "name": "Corn & Pea Garden Crunch",
+        "description": "Sweet corn, tender green peas, bell pepper, and crisp garden greens.",
+        "sizes": [
+          { "label": "Regular (200 g)", "grams": 200, "price": 60 },
+          { "label": "Large (300 g)", "grams": 300, "price": 80 }
+        ],
+        "category": "Fresh Salads",
+        "image": "/images/menu/corn-pea-garden-crunch/01-hero.png",
+        "alt": "Corn & Pea Garden Crunch salad with sweet corn, green peas, bell pepper, and greens on cream background"
+      },
+      {
+        "id": "salad-sprout-power",
+        "slug": "sprout-power",
+        "name": "Sprout Power",
+        "description": "Protein-rich mixed sprouts with onion, tomato, coriander, and lemon.",
+        "sizes": [
+          { "label": "Regular (200 g)", "grams": 200, "price": 65 },
+          { "label": "Large (300 g)", "grams": 300, "price": 90 }
+        ],
+        "category": "Fresh Salads",
+        "image": "/images/menu/sprout-power/01-hero.png",
+        "alt": "Sprout Power salad with mixed sprouts, onion, tomato, and fresh coriander on cream background"
+      },
+      {
+        "id": "salad-mediterranean-fresh",
+        "slug": "mediterranean-fresh",
+        "name": "Mediterranean Fresh",
+        "description": "Olives, crisp cucumber, juicy tomato, soft cheese cubes, and Mediterranean herbs.",
+        "sizes": [
+          { "label": "Regular (200 g)", "grams": 200, "price": 75 },
+          { "label": "Large (300 g)", "grams": 300, "price": 105 }
+        ],
+        "category": "Fresh Salads",
+        "image": "/images/menu/mediterranean-fresh/01-hero.png",
+        "alt": "Mediterranean Fresh salad with olives, cucumber, tomato, feta-style cubes, and herbs on cream background"
+      },
+      {
+        "id": "salad-seasonal-special-harvest-bowl",
+        "slug": "seasonal-special-harvest-bowl",
+        "name": "Seasonal Special – Harvest Bowl",
+        "description": "Chef-curated seasonal roasted and raw vegetables over crisp greens.",
+        "sizes": [
+          { "label": "Regular (200 g)", "grams": 200, "price": 55 },
+          { "label": "Large (300 g)", "grams": 300, "price": 80 }
+        ],
+        "category": "Fresh Salads",
+        "image": "/images/menu/seasonal-special-harvest-bowl/01-hero.png",
+        "alt": "Seasonal Special Harvest Bowl salad with seasonal roasted and raw vegetables and greens on cream background"
+      }
+    ],
+    "salad_note": "Dressings are optional and charged separately.",
+    "protein_addons": [
+      {
+        "id": "protein-chicken-100",
+        "group": "Ghee-roasted chicken",
+        "name": "Ghee-roasted chicken (100 g cooked)",
+        "portion": "100 g cooked",
+        "price": 95,
+        "image": "/images/menu/protein-chicken/01-hero.png",
+        "alt": "Ghee-roasted chicken with 30 g pickled onions on cream background"
+      },
+      {
+        "id": "protein-chicken-200",
+        "group": "Ghee-roasted chicken",
+        "name": "Ghee-roasted chicken (200 g cooked)",
+        "portion": "200 g cooked",
+        "price": 175,
+        "image": "/images/menu/protein-chicken/01-hero.png",
+        "alt": "Ghee-roasted chicken with 30 g pickled onions on cream background"
+      },
+      {
+        "id": "protein-paneer-100",
+        "group": "Ghee-roasted organic paneer",
+        "name": "Ghee-roasted organic paneer (100 g)",
+        "portion": "100 g",
+        "price": 150,
+        "image": "/images/menu/protein-paneer/01-hero.png",
+        "alt": "Ghee-roasted organic paneer cubes with 30 g pickled onions on cream background"
+      },
+      {
+        "id": "protein-paneer-200",
+        "group": "Ghee-roasted organic paneer",
+        "name": "Ghee-roasted organic paneer (200 g)",
+        "portion": "200 g",
+        "price": 270,
+        "image": "/images/menu/protein-paneer/01-hero.png",
+        "alt": "Ghee-roasted organic paneer cubes with 30 g pickled onions on cream background"
+      },
+      {
+        "id": "protein-eggs-2",
+        "group": "Boiled eggs",
+        "name": "Boiled eggs (2 eggs)",
+        "portion": "2 eggs",
+        "price": 40,
+        "image": "/images/menu/protein-eggs/01-hero.png",
+        "alt": "Halved boiled eggs with 30 g pickled onions on cream background"
+      },
+      {
+        "id": "protein-eggs-4",
+        "group": "Boiled eggs",
+        "name": "Boiled eggs (4 eggs)",
+        "portion": "4 eggs",
+        "price": 70,
+        "image": "/images/menu/protein-eggs/01-hero.png",
+        "alt": "Halved boiled eggs with 30 g pickled onions on cream background"
+      }
+    ],
+    "protein_note": "Protein servings include 30 g pickled onions.",
+    "overnight_oats": [
+      {
+        "id": "oats-regular",
+        "slug": "overnight-oats",
+        "name": "Overnight Oats – Regular",
+        "portion": "200 ml",
+        "price": 50,
+        "image": "/images/menu/overnight-oats/01-hero.png",
+        "alt": "Creamy overnight oats topped with chia seeds, mixed seeds, and honey drizzle on cream background"
+      },
+      {
+        "id": "oats-large",
+        "slug": "overnight-oats",
+        "name": "Overnight Oats – Large",
+        "portion": "400 ml",
+        "price": 90,
+        "image": "/images/menu/overnight-oats/01-hero.png",
+        "alt": "Creamy overnight oats topped with chia seeds, mixed seeds, and honey drizzle on cream background"
+      }
+    ],
+    "oats_base_ingredients": ["Rolled oats", "Chia seeds", "Milk", "Honey", "Mixed seeds"],
+    "fresh_fruit_addons": [
+      { "id": "fruit-addon-washington-apple", "name": "Washington apple", "portion": "25 g", "price": 20, "image": "/images/menu/addon-washington-apple/01-hero.png" },
+      { "id": "fruit-addon-banana", "name": "Banana", "portion": "25 g", "price": 5, "image": "/images/menu/addon-banana/01-hero.png" },
+      { "id": "fruit-addon-papaya", "name": "Papaya", "portion": "25 g", "price": 3, "image": "/images/menu/addon-papaya/01-hero.png" },
+      { "id": "fruit-addon-chikoo", "name": "Chikoo", "portion": "25 g", "price": 4, "image": "/images/menu/addon-chikoo/01-hero.png" },
+      { "id": "fruit-addon-sweet-grapes", "name": "Sweet grapes", "portion": "25 g", "price": 6, "image": "/images/menu/addon-sweet-grapes/01-hero.png" },
+      { "id": "fruit-addon-mango", "name": "Mango", "portion": "25 g", "price": "Seasonal pricing", "image": "/images/menu/addon-mango/01-hero.png" },
+      { "id": "fruit-addon-blueberries", "name": "Blueberries", "portion": "25 g", "price": "Premium pricing – to be finalized", "image": "/images/menu/addon-blueberries/01-hero.png" }
+    ],
+    "dry_fruit_nut_addons": [
+      { "id": "dry-addon-dates", "name": "Dates", "portion": "10 g", "price": 15, "image": "/images/menu/addon-dates/01-hero.png" },
+      { "id": "dry-addon-raisins", "name": "Raisins", "portion": "10 g", "price": 15, "image": "/images/menu/addon-raisins/01-hero.png" },
+      { "id": "dry-addon-roasted-almonds", "name": "Roasted almonds", "portion": "10 g", "price": 15, "image": "/images/menu/addon-roasted-almonds/01-hero.png" },
+      { "id": "dry-addon-roasted-cashews", "name": "Roasted cashews", "portion": "10 g", "price": 15, "image": "/images/menu/addon-roasted-cashews/01-hero.png" }
+    ],
+    "dressing_options": [
+      { "id": "dressing-olive-oil-lemon", "name": "Olive oil, lemon, pepper and salt", "serving": "Optional", "price": "To be finalized", "image": "/images/menu/dressing-olive-oil-lemon/01-hero.png" },
+      { "id": "dressing-mint-yoghurt", "name": "Mint yoghurt", "serving": "Optional", "price": "To be finalized", "image": "/images/menu/dressing-mint-yoghurt/01-hero.png" },
+      { "id": "dressing-chilli-lemon-yoghurt", "name": "Chilli, lemon and yoghurt", "serving": "Optional", "price": "To be finalized", "image": "/images/menu/dressing-chilli-lemon-yoghurt/01-hero.png" }
+    ],
+    "dressing_note": "Dressing prices are still to be finalized."
+  }
+}
