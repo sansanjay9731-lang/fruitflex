@@ -1,0 +1,167 @@
+[
+  {
+    "id": "std-apple",
+    "name": "Shimla Apple Cubes",
+    "category": "Standard",
+    "portionGrams": 100,
+    "pricePerPortion": 35,
+    "calories": 52,
+    "protein": 0.3,
+    "description": "Crisp, ozone-washed red apples sliced fresh at 4:30 AM.",
+    "image": "images/items/std-apple.jpg"
+  },
+  {
+    "id": "std-papaya",
+    "name": "Sweet Papaya Cubes",
+    "category": "Standard",
+    "portionGrams": 100,
+    "pricePerPortion": 25,
+    "calories": 43,
+    "protein": 0.5,
+    "description": "Naturally sweet, ripe papaya rich in digestive enzymes.",
+    "image": "images/items/std-papaya.jpg"
+  },
+  {
+    "id": "std-guava",
+    "name": "Pink & Thai Guava",
+    "category": "Standard",
+    "portionGrams": 100,
+    "pricePerPortion": 30,
+    "calories": 68,
+    "protein": 2.6,
+    "description": "Crunchy guava wedges packed with Vitamin C and fiber.",
+    "image": "images/items/std-guava.jpg"
+  },
+  {
+    "id": "std-watermelon",
+    "name": "Chilled Watermelon",
+    "category": "Standard",
+    "portionGrams": 125,
+    "pricePerPortion": 25,
+    "calories": 38,
+    "protein": 0.8,
+    "description": "Hydrating seedless watermelon cubes for instant morning freshness.",
+    "image": "images/items/std-watermelon.jpg"
+  },
+  {
+    "id": "std-banana",
+    "name": "Robusta Banana Coins",
+    "category": "Standard",
+    "portionGrams": 100,
+    "pricePerPortion": 20,
+    "calories": 89,
+    "protein": 1.1,
+    "description": "Potassium-rich energy booster ideal for pre/post workouts.",
+    "image": "images/items/std-banana.jpg"
+  },
+  {
+    "id": "std-melon",
+    "name": "Sun Melon Wedges",
+    "category": "Standard",
+    "portionGrams": 100,
+    "pricePerPortion": 28,
+    "calories": 34,
+    "protein": 0.8,
+    "description": "Cool, aromatic muskmelon cubes cut fresh before dispatch.",
+    "image": "images/items/std-melon.jpg"
+  },
+  {
+    "id": "exo-dragon",
+    "name": "White Dragon Fruit",
+    "category": "Exotic",
+    "portionGrams": 100,
+    "pricePerPortion": 65,
+    "calories": 60,
+    "protein": 1.2,
+    "description": "Antioxidant-rich pitahaya cubes with delicate crunch.",
+    "image": "images/items/exo-dragon.jpg"
+  },
+  {
+    "id": "exo-kiwi",
+    "name": "Zesty Green Kiwi",
+    "category": "Exotic",
+    "portionGrams": 80,
+    "pricePerPortion": 55,
+    "calories": 49,
+    "protein": 0.9,
+    "description": "Tangy imported kiwi wheels loaded with Vitamin C & actinidin.",
+    "image": "images/items/exo-kiwi.jpg"
+  },
+  {
+    "id": "exo-pomegranate",
+    "name": "Ruby Pomegranate Arils",
+    "category": "Exotic",
+    "portionGrams": 100,
+    "pricePerPortion": 50,
+    "calories": 83,
+    "protein": 1.7,
+    "description": "Hand-deseeded sweet ruby pearls for heart & skin health.",
+    "image": "images/items/exo-pomegranate.jpg"
+  },
+  {
+    "id": "exo-grapes",
+    "name": "Red & Green Grape Medley",
+    "category": "Exotic",
+    "portionGrams": 100,
+    "pricePerPortion": 45,
+    "calories": 69,
+    "protein": 0.7,
+    "description": "Seedless red globe and crisp green grapes, triple-washed.",
+    "image": "images/items/exo-grapes.jpg"
+  },
+  {
+    "id": "sal-moong",
+    "name": "Sprouted Green Gram Salad",
+    "category": "Salads",
+    "portionGrams": 125,
+    "pricePerPortion": 45,
+    "calories": 145,
+    "protein": 9.5,
+    "description": "Romaine lettuce, sprouted green gram, cucumber, capsicum & roasted groundnuts.",
+    "image": "images/items/sal-moong.jpg"
+  },
+  {
+    "id": "sal-chickpea",
+    "name": "Chickpea & Sweet Corn Salad",
+    "category": "Salads",
+    "portionGrams": 125,
+    "pricePerPortion": 40,
+    "calories": 160,
+    "protein": 8.2,
+    "description": "Green lettuce, boiled chickpeas, sweet corn, peas & crisp capsicum.",
+    "image": "images/items/sal-chickpea.jpg"
+  },
+  {
+    "id": "sal-rajma",
+    "name": "Rajma & Sesame Crunch Salad",
+    "category": "Salads",
+    "portionGrams": 125,
+    "pricePerPortion": 45,
+    "calories": 155,
+    "protein": 8.8,
+    "description": "Romaine lettuce, boiled rajma, carrot, bell peppers & toasted sesame seeds.",
+    "image": "images/items/sal-rajma.jpg"
+  },
+  {
+    "id": "sal-kalachana",
+    "name": "Kala Chana & Mint Salad",
+    "category": "Salads",
+    "portionGrams": 125,
+    "pricePerPortion": 40,
+    "calories": 150,
+    "protein": 8.5,
+    "description": "Iceberg lettuce, black chickpeas, cucumber, tomato & fresh coriander.",
+    "image": "images/items/sal-kalachana.jpg"
+  },
+  {
+    "id": "sal-broccoli",
+    "name": "Steamed Broccoli & Corn",
+    "category": "Salads",
+    "portionGrams": 75,
+    "pricePerPortion": 35,
+    "calories": 55,
+    "protein": 3.1,
+    "description": "Lightly steamed broccoli florets & sweet golden corn kernels.",
+    "image": "images/items/sal-broccoli.jpg"
+  }
+]

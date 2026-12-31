@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>FruitFlex — Brand Identity Kit 2024</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <style>
+    /* ══════════════════════════════════════════
+       TOKENS — mobile-first
+    ══════════════════════════════════════════ */
+    :root {
+      --leaf:   #164A36;
+      --papaya: #F78B56;
+      --cream:  #FFF7E7;
+      --guava:  #D7E7A8;
+      --mint:   #9DD4B2;
+      --ruby:   #E03B3B;
+      --border: rgba(22,74,54,.12);
+
+      /* Mobile base spacing */
+      --px: 20px;          /* page horizontal pad */
+      --py: 56px;          /* section vertical pad */
+      --gap: 16px;         /* default gap */
+      --r-card: 20px;
+      --r-pill: 999px;
+    }
+
+    /* ══════════════════════════════════════════
+       RESET
+    ══════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      background: var(--cream);
+      color: var(--leaf);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img, svg { display: block; max-width: 100%; }
+
+    /* ══════════════════════════════════════════
+       NAV — mobile: brand + pill only
+    ══════════════════════════════════════════ */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 var(--px);
+      background: rgba(255,247,231,.9);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      min-width: 0;
+    }
+    .nav-brand span {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .nav-links { display: none; } /* hidden on mobile */
+    .nav-pill {
+      flex-shrink: 0;
+      background: var(--leaf);
+      color: var(--cream);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: var(--r-pill);
+      white-space: nowrap;
+    }
+
+    /* ══════════════════════════════════════════
+       SECTION WRAPPER
+    ══════════════════════════════════════════ */
+    .wrap {
+      padding: var(--py) var(--px);
+    }
+    .wrap + .wrap { padding-top: 0; }
+
+    /* ══════════════════════════════════════════
+       EYEBROW
+    ══════════════════════════════════════════ */
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    .eyebrow-num, .eyebrow-title {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      opacity: .4;
+      white-space: nowrap;
+    }
+    .eyebrow-rule {
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+      min-width: 0;
+    }
+
+    /* ══════════════════════════════════════════
+       00 · HERO
+    ══════════════════════════════════════════ */
+    .hero {
+      padding: 60px var(--px) 52px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      min-height: calc(100svh - 60px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    /* Blobs */
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .blob-a { width: 300px; height: 300px; background: rgba(215,231,168,.45); top: -80px; left: -80px; }
+    .blob-b { width: 240px; height: 240px; background: rgba(247,139,86,.22); bottom: -60px; right: -60px; }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--leaf);
+      color: var(--cream);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 8px 18px;
+      border-radius: var(--r-pill);
+      margin-bottom: 36px;
+    }
+    .kicker-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--guava);
+      animation: blink 2.2s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+    @keyframes blink {
+      0%,100% { opacity:1; transform:scale(1); }
+      50%      { opacity:.3; transform:scale(1.6); }
+    }
+
+    /* Hero wordmark — scales with viewport */
+    .hero-wordmark {
+      width: min(340px, 90vw);
+      height: auto;
+      margin: 0 auto 24px;
+    }
+
+    .hero-sub {
+      font-size: 14px;
+      font-weight: 500;
+      opacity: .6;
+      margin-bottom: 44px;
+      line-height: 1.6;
+      max-width: 280px;
+    }
+
+    /* Reversed banner — pill on mobile */
+    .rev-banner {
+      background: var(--leaf);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 28px;
+      border-radius: 24px;
+      margin-bottom: 52px;
+      box-shadow: 0 16px 40px rgba(22,74,54,.22);
+    }
+    .rev-banner svg { width: min(240px, 70vw); height: auto; }
+
+    .hero-scroll {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      opacity: .3;
+    }
+
+    /* ══════════════════════════════════════════
+       01 · COLOUR
+    ══════════════════════════════════════════ */
+    /* 2-col swatches on mobile */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--gap);
+      margin-bottom: var(--gap);
+    }
+    .swatch {
+      border-radius: var(--r-card);
+      overflow: hidden;
+      transition: transform .3s cubic-bezier(.34,1.56,.64,1);
+      cursor: default;
+    }
+    .swatch:active { transform: scale(.97); }
+    .swatch-face {
+      height: 100px;
+      display: flex;
+      align-items: flex-start;
+      padding: 14px;
+    }
+    .swatch-pip {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255,255,255,.35);
+    }
+    .swatch-body { padding: 14px 14px 18px; }
+    .swatch-name { font-size: 17px; font-weight: 800; margin-bottom: 2px; }
+    .swatch-hex  { font-family: 'SF Mono','Fira Code',monospace; font-size: 12px; font-weight: 600; opacity: .65; }
+    .swatch-role { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; opacity: .4; margin-top: 6px; }
+
+    /* Colour meta — stacked on mobile */
+    .colour-meta {
+      display: flex;
+      flex-direction: column;
+      gap: var(--gap);
+    }
+    .meta-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 22px 20px;
+    }
+    .meta-label {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase;
+      opacity: .38; margin-bottom: 16px;
+    }
+    .ratio-bar {
+      display: flex; height: 10px;
+      border-radius: var(--r-pill);
+      overflow: hidden; gap: 2px;
+      margin-bottom: 12px;
+    }
+    .ratio-bar span { border-radius: var(--r-pill); }
+    .ratio-legend {
+      display: flex; flex-wrap: wrap;
+      gap: 10px 16px;
+      font-size: 12px; font-weight: 600; opacity: .6;
+    }
+    .contrast-row { display: flex; flex-direction: column; gap: 12px; }
+    .contrast-item { display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; }
+    .contrast-swatch {
+      width: 32px; height: 32px;
+      border-radius: 9px; flex-shrink: 0;
+    }
+
+    /* ══════════════════════════════════════════
+       02 · TYPOGRAPHY
+    ══════════════════════════════════════════ */
+    .type-panel {
+      background: var(--leaf);
+      color: var(--cream);
+      border-radius: var(--r-card);
+      padding: 36px 24px;
+      overflow: hidden;
+    }
+    .type-sec-label {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase;
+      opacity: .4; margin-bottom: 16px;
+    }
+    .type-display {
+      font-size: clamp(40px, 12vw, 72px);
+      font-weight: 800;
+      line-height: .98;
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+    }
+    .type-body-specimen {
+      font-size: 14px; line-height: 1.7;
+      opacity: .55; margin-bottom: 36px;
+    }
+    .divider { height: 1px; background: rgba(255,247,231,.1); margin: 32px 0; }
+    .weight-list { display: flex; flex-direction: column; gap: 0; }
+    .weight-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255,247,231,.1);
+      padding: 13px 0;
+    }
+    .weight-row:last-child { border-bottom: none; }
+    .weight-num { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; opacity: .38; }
+    .scale-list { display: flex; flex-direction: column; gap: 0; margin-top: 32px; }
+    .scale-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid rgba(255,247,231,.1);
+      padding: 12px 0;
+    }
+    .scale-row:last-child { border-bottom: none; }
+    .scale-name { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; opacity: .38; white-space: nowrap; }
+
+    /* ══════════════════════════════════════════
+       03 · LOGO SYSTEM
+    ══════════════════════════════════════════ */
+    /* 2-col on mobile */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--gap);
+    }
+    .logo-tile {
+      border-radius: var(--r-card);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px 44px;
+      position: relative;
+      min-height: 140px;
+    }
+    /* wide tiles span full width */
+    .logo-tile.wide { grid-column: 1 / -1; padding: 32px 24px 48px; }
+    .tile-badge {
+      position: absolute;
+      bottom: 14px;
+      left: 50%; transform: translateX(-50%);
+      font-size: 9px; font-weight: 700;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      opacity: .38; white-space: nowrap;
+    }
+
+    /* ══════════════════════════════════════════
+       04 · PACKAGING
+    ══════════════════════════════════════════ */
+    /* Stacked on mobile */
+    .pack-grid {
+      display: flex;
+      flex-direction: column;
+      gap: var(--gap);
+    }
+    .box-stage {
+      background: var(--leaf);
+      border-radius: var(--r-card);
+      aspect-ratio: 1 / 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 8%;
+      width: 100%;
+    }
+    .box-stage::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(255,247,231,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,247,231,.035) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+    .fruit { position: absolute; border-radius: 50%; pointer-events: none; }
+    .fr1 { width: 22%; height: 22%; background: var(--papaya); top: 7%;   left: 7%;   }
+    .fr2 { width: 15%; height: 15%; background: var(--guava);  top: 10%;  right: 15%; }
+    .fr3 { width: 26%; height: 26%; background: var(--ruby);   bottom: 10%; left: 10%; }
+    .fr4 { width: 14%; height: 14%; background: var(--papaya); bottom: 14%; right: 12%;}
+    .fr5 { width: 19%; height: 19%; background: var(--guava);  bottom: 3%;  right: 36%;}
+    .fr6 { width:  9%; height:  9%; background: var(--mint);   top: 52%;    left: 55%; }
+
+    .label-card {
+      background: var(--cream);
+      border-radius: 14px;
+      padding: 22px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 16px 48px rgba(0,0,0,.22), 0 4px 12px rgba(0,0,0,.1);
+      width: 72%;
+    }
+    .label-card svg { width: 100%; height: auto; margin-bottom: 8px; }
+    .label-tagline {
+      font-size: 9px; font-weight: 700;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      opacity: .5; text-align: center;
+    }
+    .tier-badge {
+      position: absolute;
+      right: 12px; top: 12px;
+      background: var(--papaya);
+      color: var(--leaf);
+      border-radius: 11px;
+      padding: 10px 12px;
+      font-weight: 800; font-size: 10px;
+      z-index: 3; text-align: center; line-height: 1.4;
+      box-shadow: 0 6px 18px rgba(247,139,86,.4);
+    }
+    .tier-badge em { display:block; font-style:normal; font-size:9px; font-weight:600; opacity:.7; margin-top:2px; }
+
+    .pack-notes { display: flex; flex-direction: column; gap: var(--gap); }
+    .note-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 20px;
+    }
+    .note-tag {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 9px; font-weight: 800; letter-spacing: 2px;
+      text-transform: uppercase; opacity: .45; margin-bottom: 8px;
+    }
+    .note-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--papaya); flex-shrink: 0; }
+    .note-card h4 { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
+    .note-card p  { font-size: 13px; line-height: 1.65; opacity: .65; }
+    .disclaimer {
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: rgba(22,74,54,.04);
+      border: 1px dashed rgba(22,74,54,.2);
+      font-size: 11px; font-style: italic; opacity: .55; line-height: 1.6;
+    }
+
+    /* ══════════════════════════════════════════
+       05 · INSTAGRAM
+    ══════════════════════════════════════════ */
+    .ig-wrap {
+      background: var(--leaf);
+      border-radius: var(--r-card);
+      padding: 28px 20px;
+      color: var(--cream);
+    }
+    .ig-eyebrow {
+      display: flex; align-items: center;
+      gap: 14px; margin-bottom: 24px;
+    }
+    .ig-eyebrow-label {
+      font-size: 10px; font-weight: 800;
+      letter-spacing: 2.5px; text-transform: uppercase;
+      opacity: .38; white-space: nowrap;
+    }
+    .ig-eyebrow-rule { flex: 1; height: 1px; background: rgba(255,247,231,.1); }
+
+    /* Horizontal scroll carousel on mobile */
+    .ig-scroller {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      padding-bottom: 4px;
+      margin: 0 -20px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+    .ig-scroller::-webkit-scrollbar { display: none; }
+
+    .ig-card {
+      flex: 0 0 220px;
+      border-radius: 18px;
+      aspect-ratio: 9/16;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      scroll-snap-align: start;
+    }
+    .ig-a { background: var(--cream); color: var(--leaf); }
+    .ig-b { background: var(--papaya); color: var(--leaf); }
+    .ig-c {
+      background: rgba(255,247,231,.07);
+      border: 1.5px solid rgba(255,247,231,.14);
+      color: var(--cream);
+    }
+
+    .ig-topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 9px; font-weight: 800; letter-spacing: 1.5px;
+      text-transform: uppercase; opacity: .4; flex-shrink: 0;
+    }
+    .ig-topbar-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+    .ig-headline {
+      font-size: 20px; font-weight: 800;
+      line-height: 1.08; letter-spacing: -.5px;
+      margin-top: 16px; flex-shrink: 0;
+    }
+
+    .ig-visual {
+      flex: 1; display: flex;
+      align-items: center; justify-content: center;
+      padding: 10px 0;
+    }
+    .fruit-mosaic {
+      display: grid; grid-template-columns: repeat(3,1fr);
+      gap: 7px; width: 80px;
+    }
+    .mosaic-dot { aspect-ratio: 1; border-radius: 50%; }
+
+    .ig-bottom { flex-shrink: 0; margin-top: auto; }
+    .ig-cta-text { font-size: 11px; font-weight: 700; letter-spacing: .3px; opacity: .55; }
+
+    .price-stack { display: flex; flex-direction: column; gap: 8px; }
+    .price-row {
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(22,74,54,.12);
+      border-radius: 10px; padding: 10px 12px;
+      font-weight: 700; font-size: 12px;
+    }
+    .price-val { font-size: 16px; font-weight: 800; }
+
+    .rating-box {
+      background: rgba(255,247,231,.08);
+      border: 1px solid rgba(255,247,231,.12);
+      border-radius: 12px; padding: 12px;
+      text-align: center; margin-bottom: 10px;
+    }
+    .rating-num { font-size: 20px; font-weight: 800; line-height: 1; margin-bottom: 3px; }
+    .rating-sub { font-size: 9px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; opacity: .4; }
+    .review-quote { font-size: 11px; font-style: italic; text-align: center; opacity: .5; line-height: 1.5; margin-bottom: 10px; }
+
+    .cta-button {
+      display: block; background: var(--papaya); color: var(--leaf);
+      border-radius: 10px; padding: 11px 14px;
+      font-weight: 800; font-size: 12px; text-align: center; margin-bottom: 6px;
+    }
+    .cta-sub { text-align: center; font-size: 9px; font-weight: 700; letter-spacing: .5px; opacity: .35; }
+
+    /* scroll hint dots */
+    .ig-scroll-hint {
+      display: flex; align-items: center; justify-content: center;
+      gap: 6px; margin-top: 20px;
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 1.5px; text-transform: uppercase; opacity: .35;
+    }
+
+    .ig-formats {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(255,247,231,.05);
+      border: 1px solid rgba(255,247,231,.1);
+    }
+    .ig-formats-top {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase;
+      opacity: .38; margin-bottom: 10px;
+    }
+    .ig-format-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .ig-tag {
+      background: rgba(255,247,231,.1);
+      border-radius: var(--r-pill);
+      padding: 5px 13px;
+      font-size: 11px; font-weight: 600;
+    }
+    .ig-formats-note { font-size: 11px; font-weight: 600; opacity: .35; line-height: 1.5; }
+
+    /* ══════════════════════════════════════════
+       06 · DO / DON'T
+    ══════════════════════════════════════════ */
+    /* Single column on mobile */
+    .ddt-grid {
+      display: flex;
+      flex-direction: column;
+      gap: var(--gap);
+    }
+    .ddt-card {
+      border-radius: var(--r-card);
+      overflow: hidden;
+      border: 1.5px solid transparent;
+    }
+    .ddt-card.do   { border-color: rgba(215,231,168,.7); background: rgba(215,231,168,.08); }
+    .ddt-card.dont { border-color: rgba(224,59,59,.2);   background: rgba(224,59,59,.04);  }
+
+    .ddt-top {
+      padding: 24px 20px;
+      display: flex; flex-direction: column;
+      align-items: flex-start; gap: 16px;
+    }
+    .ddt-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 10px; font-weight: 800;
+      letter-spacing: 2px; text-transform: uppercase;
+    }
+    .ddt-pill.do   { color: var(--leaf); opacity: .55; }
+    .ddt-pill.dont { color: var(--ruby); opacity: .75; }
+
+    .ddt-example { width: 100%; border-radius: 14px; }
+
+    .ddt-bottom {
+      padding: 18px 20px 22px;
+      border-top: 1px solid rgba(22,74,54,.08);
+    }
+    .ddt-card.dont .ddt-bottom { border-top-color: rgba(224,59,59,.12); }
+    .ddt-bottom h4 { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
+    .ddt-bottom p  { font-size: 13px; opacity: .6; line-height: 1.65; }
+
+    .logo-approved {
+      display: flex; gap: 10px;
+      align-items: center; justify-content: center;
+      flex-wrap: wrap; width: 100%;
+    }
+    .logo-swatch {
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .logo-swatch svg { width: 44px; height: auto; }
+
+    .logo-bad {
+      display: flex; gap: 10px;
+      align-items: center; justify-content: center;
+      flex-wrap: wrap; width: 100%;
+    }
+    .logo-bad-swatch {
+      border-radius: 12px;
+      padding: 16px 18px;
+      position: relative;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .logo-bad-swatch svg { width: 44px; height: auto; opacity: .5; }
+    .bad-x {
+      position: absolute; top: 5px; right: 5px;
+      background: var(--ruby); border-radius: 50%;
+      width: 16px; height: 16px;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    /* ══════════════════════════════════════════
+       FOOTER
+    ══════════════════════════════════════════ */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px var(--px);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .footer-brand {
+      display: flex; align-items: center; gap: 12px;
+    }
+    .footer-brand p { font-size: 14px; font-weight: 700; opacity: .65; }
+    .footer-brand small {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 1.5px; text-transform: uppercase; opacity: .35;
+    }
+    .footer-copy { font-size: 12px; font-weight: 600; opacity: .4; }
+
+    /* ══════════════════════════════════════════
+       SCROLL ANIMATION
+    ══════════════════════════════════════════ */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .6s cubic-bezier(.16,1,.3,1), transform .6s cubic-bezier(.16,1,.3,1);
+    }
+    .fade-up.in { opacity: 1; transform: translateY(0); }
+
+    /* ══════════════════════════════════════════
+       TABLET  ≥ 640px
+    ══════════════════════════════════════════ */
+    @media (min-width: 640px) {
+      :root { --px: 32px; --py: 72px; --gap: 20px; }
+      .nav { height: 64px; }
+      .hero-wordmark { width: min(420px, 85vw); }
+      .rev-banner svg { width: min(300px, 70vw); }
+      .swatch-face { height: 140px; }
+      .swatch-name { font-size: 20px; }
+      .ig-scroller { margin: 0 -32px; padding-left: 32px; padding-right: 32px; }
+      .ig-card { flex: 0 0 260px; }
+      .ddt-grid { display: grid; grid-template-columns: 1fr 1fr; }
+    }
+
+    /* ══════════════════════════════════════════
+       DESKTOP  ≥ 1024px
+    ══════════════════════════════════════════ */
+    @media (min-width: 1024px) {
+      :root {
+        --px: clamp(40px, 5vw, 80px);
+        --py: clamp(72px, 7vw, 120px);
+        --gap: clamp(20px, 2.5vw, 36px);
+        --r-card: 28px;
+      }
+      .nav { height: 68px; }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+        list-style: none;
+      }
+      .nav-links a {
+        font-size: 11px; font-weight: 700;
+        letter-spacing: 1.5px; text-transform: uppercase;
+        text-decoration: none; color: var(--leaf);
+        opacity: .45; transition: opacity .2s;
+      }
+      .nav-links a:hover { opacity: 1; }
+      .nav-brand span { font-size: 13px; }
+      .nav-pill { font-size: 11px; padding: 9px 20px; }
+
+      .hero { padding: 80px var(--px) 72px; }
+      .hero-wordmark { width: min(560px, 80vw); }
+      .rev-banner { padding: 28px 64px; border-radius: 999px; }
+      .rev-banner svg { width: min(320px, 60vw); }
+
+      .palette-grid { grid-template-columns: repeat(4, 1fr); }
+      .swatch-face { height: 180px; }
+      .swatch-name { font-size: 22px; }
+      .colour-meta { flex-direction: row; }
+
+      .type-panel { padding: 64px 72px; }
+      .type-panel-inner {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 72px;
+        align-items: start;
+      }
+      .type-panel::after {
+        content: 'Aa';
+        position: absolute;
+        right: -20px; top: 50%;
+        transform: translateY(-50%);
+        font-size: clamp(240px, 25vw, 380px);
+        font-weight: 800; line-height: 1;
+        opacity: .035; pointer-events: none;
+        color: var(--cream);
+      }
+      .type-body-specimen { margin-bottom: 0; }
+
+      .logo-grid { grid-template-columns: repeat(3, 1fr); }
+      .logo-tile.wide { grid-column: auto; }
+      .logo-tile { min-height: 220px; padding: 48px 32px 52px; }
+
+      .pack-grid {
+        display: grid;
+        grid-template-columns: 1.15fr 1fr;
+        flex-direction: unset;
+        align-items: start;
+      }
+      .box-stage { aspect-ratio: 1 / 1.05; }
+
+      /* Instagram: 3-col grid on desktop (no scroll) */
+      .ig-wrap { padding: 56px 56px; }
+      .ig-scroller {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--gap);
+        overflow-x: visible;
+        margin: 0;
+        padding: 0;
+        scroll-snap-type: none;
+      }
+      .ig-card { flex: none; aspect-ratio: 9/16; }
+
+      .ig-formats { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+      .ig-formats-top { margin-bottom: 0; }
+      .ig-format-tags { margin-bottom: 0; }
+
+      .ddt-grid { display: grid; grid-template-columns: 1fr 1fr; }
+      .ddt-top { padding: 36px 32px; }
+      .ddt-bottom { padding: 24px 32px 28px; }
+
+      footer { flex-direction: row; align-items: center; justify-content: space-between; gap: 24px; padding: 44px var(--px); }
+    }
+
+    /* type panel positioning */
+    .type-panel { position: relative; }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════ NAV ════════════════ -->
+<nav class="nav">
+  <div class="nav-brand">
+    <svg width="28" height="28" viewBox="0 0 60 60" aria-hidden="true">
+      <circle cx="30" cy="32" r="28" fill="#164A36"/>
+      <path d="M12 32 Q12 14 30 14 Q48 14 48 32 Q48 56 12 56 Z" fill="#FFF7E7"/>
+      <path d="M30 14 C30 2 40 -4 52 0 C52 16 42 22 30 14Z" fill="#D7E7A8"/>
+      <circle cx="20" cy="44" r="5" fill="#F78B56"/>
+      <circle cx="36" cy="48" r="3.5" fill="#F78B56" opacity=".6"/>
+    </svg>
+    <span>FruitFlex&nbsp;/&nbsp;Identity Kit</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#colour">Colour</a></li>
+    <li><a href="#type">Type</a></li>
+    <li><a href="#logo">Logo</a></li>
+    <li><a href="#pack">Pack</a></li>
+    <li><a href="#social">Social</a></li>
+    <li><a href="#rules">Rules</a></li>
+  </ul>
+  <div class="nav-pill">BLR</div>
+</nav>
+
+<!-- ════════════════ 00 HERO ════════════════ -->
+<section class="hero">
+  <div class="blob blob-a" aria-hidden="true"></div>
+  <div class="blob blob-b" aria-hidden="true"></div>
+
+  <div class="hero-inner fade-up">
+    <div class="hero-kicker">
+      <div class="kicker-dot" aria-hidden="true"></div>
+      Brand Identity Kit · 2024
+    </div>
+
+    <svg class="hero-wordmark" viewBox="0 0 580 130" aria-label="FruitFlex wordmark" role="img">
+      <title>FruitFlex</title>
+      <circle cx="54" cy="68" r="46" fill="#164A36"/>
+      <path d="M28 68 Q28 44 54 44 Q80 44 80 68 Q80 102 28 102 Z" fill="#FFF7E7"/>
+      <path d="M54 44 C54 24 68 12 86 16 C86 38 72 50 54 44Z" fill="#D7E7A8"/>
+      <circle cx="38" cy="84" r="7.5" fill="#F78B56"/>
+      <circle cx="64" cy="90" r="5" fill="#F78B56" opacity=".6"/>
+      <text x="116" y="98" font-family="'Plus Jakarta Sans',system-ui,sans-serif"
+            font-weight="800" font-size="84" fill="#164A36" letter-spacing="-3">fruitflex</text>
+    </svg>
+
+    <p class="hero-sub">A fresh start. In a box.<br>Fruit, salad &amp; breakfast boxes, Bengaluru</p>
+
+    <div class="rev-banner" aria-hidden="true">
+      <svg viewBox="0 0 580 130" aria-label="FruitFlex reversed logo">
+        <circle cx="54" cy="68" r="46" fill="#D7E7A8"/>
+        <path d="M28 68 Q28 44 54 44 Q80 44 80 68 Q80 102 28 102 Z" fill="#164A36"/>
+        <path d="M54 44 C54 24 68 12 86 16 C86 38 72 50 54 44Z" fill="#D7E7A8"/>
+        <circle cx="38" cy="84" r="7.5" fill="#F78B56"/>
+        <circle cx="64" cy="90" r="5" fill="#F78B56" opacity=".6"/>
+        <text x="116" y="98" font-family="'Plus Jakarta Sans',system-ui,sans-serif"
+              font-weight="800" font-size="84" fill="#FFF7E7" letter-spacing="-3">fruitflex</text>
+      </svg>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">Scroll to explore ↓</div>
+  </div>
+</section>
+
+<!-- ════════════════ 01 COLOUR ════════════════ -->
+<div class="wrap" id="colour">
+  <div class="eyebrow fade-up">
+    <div class="eyebrow-num">01</div>
+    <div class="eyebrow-rule"></div>
+    <div class="eyebrow-title">Colour System</div>
+  </div>
+
+  <div class="palette-grid fade-up">
+    <div class="swatch" style="background:#164A36;color:#FFF7E7;">
+      <div class="swatch-face" style="background:#164A36;"><div class="swatch-pip"></div></div>
+      <div class="swatch-body" style="background:rgba(0,0,0,.18);">
+        <div class="swatch-name">Leaf</div>
+        <div class="swatch-hex">#164A36</div>
+        <div class="swatch-role">Primary · Text · BG</div>
+      </div>
+    </div>
+    <div class="swatch" style="background:#F78B56;color:#164A36;">
+      <div class="swatch-face" style="background:#F78B56;"><div class="swatch-pip" style="border-color:rgba(22,74,54,.35);"></div></div>
+      <div class="swatch-body" style="background:rgba(255,255,255,.18);">
+        <div class="swatch-name">Papaya</div>
+        <div class="swatch-hex">#F78B56</div>
+        <div class="swatch-role">Accent · CTAs</div>
+      </div>
+    </div>
+    <div class="swatch" style="background:#FFF7E7;color:#164A36;border:1px solid rgba(22,74,54,.1);">
+      <div class="swatch-face" style="background:#FFF7E7;"><div class="swatch-pip" style="border-color:rgba(22,74,54,.25);"></div></div>
+      <div class="swatch-body" style="background:rgba(22,74,54,.04);">
+        <div class="swatch-name">Cream</div>
+        <div class="swatch-hex">#FFF7E7</div>
+        <div class="swatch-role">Base · Canvas</div>
+      </div>
+    </div>
+    <div class="swatch" style="background:#D7E7A8;color:#164A36;">
+      <div class="swatch-face" style="background:#D7E7A8;"><div class="swatch-pip" style="border-color:rgba(22,74,54,.25);"></div></div>
+      <div class="swatch-body" style="background:rgba(22,74,54,.07);">
+        <div class="swatch-name">Guava</div>
+        <div class="swatch-hex">#D7E7A8</div>
+        <div class="swatch-role">Secondary</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="colour-meta fade-up">
+    <div class="meta-card">
+      <div class="meta-label">Colour ratios</div>
+      <div class="ratio-bar">
+        <span style="flex:5;background:#164A36;"></span>
+        <span style="flex:2;background:#F78B56;"></span>
+        <span style="flex:2.5;background:#FFF7E7;border:1px solid rgba(22,74,54,.1);"></span>
+        <span style="flex:.5;background:#D7E7A8;"></span>
+      </div>
+      <div class="ratio-legend">
+        <span>50% Leaf</span>
+        <span>20% Papaya</span>
+        <span>25% Cream</span>
+        <span>5% Guava</span>
+      </div>
+    </div>
+    <div class="meta-card">
+      <div class="meta-label">Approved contrast pairs</div>
+      <div class="contrast-row">
+        <div class="contrast-item">
+          <div class="contrast-swatch" style="background:#164A36;border:3px solid #FFF7E7;box-shadow:0 0 0 1px #164A36;"></div>
+          <span>Leaf on Cream — primary text</span>
+        </div>
+        <div class="contrast-item">
+          <div class="contrast-swatch" style="background:#F78B56;border:3px solid #164A36;box-shadow:0 0 0 1px #F78B56;"></div>
+          <span>Papaya on Leaf — badges, CTAs</span>
+        </div>
+        <div class="contrast-item">
+          <div class="contrast-swatch" style="background:#D7E7A8;border:3px solid #164A36;box-shadow:0 0 0 1px #D7E7A8;"></div>
+          <span>Guava on Leaf — supporting marks</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ 02 TYPE ════════════════ -->
+<div class="wrap" id="type" style="padding-top:0;">
+  <div class="eyebrow fade-up">
+    <div class="eyebrow-num">02</div>
+    <div class="eyebrow-rule"></div>
+    <div class="eyebrow-title">Typography</div>
+  </div>
+
+  <div class="type-panel fade-up">
+    <div class="type-panel-inner">
+      <div>
+        <div class="type-sec-label">Typeface — Plus Jakarta Sans</div>
+        <div class="type-display">Fresh.<br>Every<br>morning.</div>
+        <p class="type-body-specimen">Fruit, salad &amp; breakfast boxes delivered daily. No prep. No fuss. Just your favourite morning ritual — handled.</p>
+      </div>
+      <div>
+        <div class="divider"></div>
+        <div class="type-sec-label">Weight scale</div>
+        <div class="weight-list">
+          <div class="weight-row">
+            <span class="weight-num">800 ExtraBold</span>
+            <span style="font-size:22px;font-weight:800;">FruitFlex</span>
+          </div>
+          <div class="weight-row">
+            <span class="weight-num">700 Bold</span>
+            <span style="font-size:22px;font-weight:700;">FruitFlex</span>
+          </div>
+          <div class="weight-row">
+            <span class="weight-num">600 SemiBold</span>
+            <span style="font-size:22px;font-weight:600;">FruitFlex</span>
+          </div>
+          <div class="weight-row">
+            <span class="weight-num">500 Medium</span>
+            <span style="font-size:22px;font-weight:500;">FruitFlex</span>
+          </div>
+          <div class="weight-row">
+            <span class="weight-num">400 Regular</span>
+            <span style="font-size:22px;font-weight:400;">FruitFlex</span>
+          </div>
+        </div>
+        <div class="scale-list">
+          <div class="type-sec-label" style="margin-top:28px;">Size scale</div>
+          <div class="scale-row">
+            <span class="scale-name">Display</span>
+            <span style="font-size:36px;font-weight:800;line-height:1;">Ag</span>
+          </div>
+          <div class="scale-row">
+            <span class="scale-name">Headline</span>
+            <span style="font-size:24px;font-weight:700;line-height:1;">Ag</span>
+          </div>
+          <div class="scale-row">
+            <span class="scale-name">Body</span>
+            <span style="font-size:16px;font-weight:400;line-height:1;">Ag</span>
+          </div>
+          <div class="scale-row">
+            <span class="scale-name">Label / UI</span>
+            <span style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;line-height:1;">AG</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ 03 LOGO ════════════════ -->
+<div class="wrap" id="logo" style="padding-top:0;">
+  <div class="eyebrow fade-up">
+    <div class="eyebrow-num">03</div>
+    <div class="eyebrow-rule"></div>
+    <div class="eyebrow-title">Logo System</div>
+  </div>
+
+  <div class="logo-grid fade-up">
+    <!-- Primary on cream — full width on mobile -->
+    <div class="logo-tile wide" style="background:#FFF7E7;border:1px solid rgba(22,74,54,.1);">
+      <svg viewBox="0 0 580 130" style="width:min(280px,78%);height:auto;" aria-label="Primary logo">
+        <circle cx="54" cy="68" r="46" fill="#164A36"/>
+        <path d="M28 68 Q28 44 54 44 Q80 44 80 68 Q80 102 28 102 Z" fill="#FFF7E7"/>
+        <path d="M54 44 C54 24 68 12 86 16 C86 38 72 50 54 44Z" fill="#D7E7A8"/>
+        <circle cx="38" cy="84" r="7.5" fill="#F78B56"/>
+        <circle cx="64" cy="90" r="5" fill="#F78B56" opacity=".6"/>
+        <text x="116" y="98" font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="800" font-size="84" fill="#164A36" letter-spacing="-3">fruitflex</text>
+      </svg>
+      <span class="tile-badge" style="color:var(--leaf);">Primary · Cream background</span>
+    </div>
+
+    <!-- Reversed -->
+    <div class="logo-tile" style="background:#164A36;">
+      <svg viewBox="0 0 108 112" style="width:min(72px,45%);" aria-label="Reversed mark">
+        <circle cx="54" cy="58" r="46" fill="#D7E7A8"/>
+        <path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#164A36"/>
+        <path d="M54 34 C54 14 68 2 86 6 C86 28 72 40 54 34Z" fill="#D7E7A8"/>
+        <circle cx="38" cy="74" r="7.5" fill="#F78B56"/>
+        <circle cx="64" cy="80" r="5" fill="#F78B56" opacity=".6"/>
+      </svg>
+      <span class="tile-badge" style="color:#FFF7E7;">Reversed · Dark BG</span>
+    </div>
+
+    <!-- Papaya -->
+    <div class="logo-tile" style="background:#F78B56;">
+      <svg viewBox="0 0 108 112" style="width:min(72px,45%);" aria-label="Papaya mark">
+        <circle cx="54" cy="58" r="46" fill="#164A36"/>
+        <path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#F78B56"/>
+        <path d="M54 34 C54 14 68 2 86 6 C86 28 72 40 54 34Z" fill="#D7E7A8"/>
+        <circle cx="38" cy="74" r="7.5" fill="#FFF7E7"/>
+        <circle cx="64" cy="80" r="5" fill="#FFF7E7" opacity=".7"/>
+      </svg>
+      <span class="tile-badge" style="color:#164A36;">Accent · Papaya BG</span>
+    </div>
+
+    <!-- Mark only -->
+    <div class="logo-tile" style="background:#FFF7E7;border:1px solid rgba(22,74,54,.1);">
+      <svg viewBox="0 0 108 112" style="width:min(72px,45%);" aria-label="Icon mark">
+        <circle cx="54" cy="58" r="46" fill="#164A36"/>
+        <path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#FFF7E7"/>
+        <path d="M54 34 C54 14 68 2 86 6 C86 28 72 40 54 34Z" fill="#D7E7A8"/>
+        <circle cx="38" cy="74" r="7.5" fill="#F78B56"/>
+        <circle cx="64" cy="80" r="5" fill="#F78B56" opacity=".6"/>
+      </svg>
+      <span class="tile-badge" style="color:var(--leaf);">Mark only · App icon</span>
+    </div>
+
+    <!-- Stacked -->
+    <div class="logo-tile" style="background:#164A36;">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;">
+        <svg viewBox="0 0 108 112" style="width:min(60px,38%);">
+          <circle cx="54" cy="58" r="46" fill="#D7E7A8"/>
+          <path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#164A36"/>
+          <path d="M54 34 C54 14 68 2 86 6 C86 28 72 40 54 34Z" fill="#D7E7A8"/>
+          <circle cx="38" cy="74" r="7.5" fill="#F78B56"/>
+          <circle cx="64" cy="80" r="5" fill="#F78B56" opacity=".6"/>
+        </svg>
+        <svg viewBox="0 0 400 54" style="width:min(150px,70%);">
+          <text x="0" y="46" font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="800" font-size="52" fill="#FFF7E7" letter-spacing="-2">fruitflex</text>
+        </svg>
+      </div>
+      <span class="tile-badge" style="color:#FFF7E7;">Stacked · Compact</span>
+    </div>
+
+    <!-- Clear space -->
+    <div class="logo-tile" style="background:#FFF7E7;border:1px solid rgba(22,74,54,.1);">
+      <div style="position:relative;padding:18px;display:flex;align-items:center;justify-content:center;">
+        <div style="position:absolute;inset:-14px;border:1.5px dashed rgba(22,74,54,.28);border-radius:4px;"></div>
+        <div style="position:absolute;top:-26px;left:50%;transform:translateX(-50%);font-size:9px;font-weight:700;color:rgba(22,74,54,.5);letter-spacing:.5px;white-space:nowrap;background:var(--cream);padding:0 5px;">1× mark height</div>
+        <svg viewBox="0 0 108 112" style="width:min(60px,38%);">
+          <circle cx="54" cy="58" r="46" fill="#164A36"/>
+          <path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#FFF7E7"/>
+          <path d="M54 34 C54 14 68 2 86 6 C86 28 72 40 54 34Z" fill="#D7E7A8"/>
+          <circle cx="38" cy="74" r="7.5" fill="#F78B56"/>
+        </svg>
+      </div>
+      <span class="tile-badge" style="color:var(--leaf);">Clear space · 1× min</span>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ 04 PACKAGING ════════════════ -->
+<div class="wrap" id="pack" style="padding-top:0;">
+  <div class="eyebrow fade-up">
+    <div class="eyebrow-num">04</div>
+    <div class="eyebrow-rule"></div>
+    <div class="eyebrow-title">Box + Label Study</div>
+  </div>
+
+  <div class="pack-grid fade-up">
+    <div class="box-stage">
+      <div class="fruit fr1" aria-hidden="true"></div>
+      <div class="fruit fr2" aria-hidden="true"></div>
+      <div class="fruit fr3" aria-hidden="true"></div>
+      <div class="fruit fr4" aria-hidden="true"></div>
+      <div class="fruit fr5" aria-hidden="true"></div>
+      <div class="fruit fr6" aria-hidden="true"></div>
+
+      <div class="tier-badge" aria-label="Regular tier">
+        REGULAR
+        <em>Fruit + salad</em>
+        <em>Label concept</em>
+      </div>
+
+      <div class="label-card">
+        <svg viewBox="0 0 580 130" aria-label="fruitflex label">
+          <circle cx="54" cy="68" r="46" fill="#164A36"/>
+          <path d="M28 68 Q28 44 54 44 Q80 44 80 68 Q80 102 28 102 Z" fill="#FFF7E7"/>
+          <path d="M54 44 C54 24 68 12 86 16 C86 38 72 50 54 44Z" fill="#D7E7A8"/>
+          <circle cx="38" cy="84" r="7.5" fill="#F78B56"/>
+          <circle cx="64" cy="90" r="5" fill="#F78B56" opacity=".6"/>
+          <text x="116" y="98" font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="800" font-size="84" fill="#164A36" letter-spacing="-3">fruitflex</text>
+        </svg>
+        <div class="label-tagline">A fresh start. In a box.</div>
+      </div>
+    </div>
+
+    <div class="pack-notes">
+      <div class="note-card">
+        <div class="note-tag"><div class="note-dot"></div>Philosophy</div>
+        <h4>Packaging that feels like a ritual.</h4>
+        <p>A dark rounded tray from above. Flat circles of papaya, guava and ruby red represent the fruit inside without over-engineering.</p>
+      </div>
+      <div class="note-card">
+        <div class="note-tag"><div class="note-dot"></div>Label system</div>
+        <h4>Cream label, always centred.</h4>
+        <p>The brand label sits at the visual midpoint. Cream on Leaf contrast ensures legibility — on a shelf, in a bag, or in a photo.</p>
+      </div>
+      <div class="note-card">
+        <div class="note-tag"><div class="note-dot"></div>Tier ID</div>
+        <h4>Orange tag for fast scanning.</h4>
+        <p>The Papaya badge identifies tier and dietary notes without competing with the brand name.</p>
+      </div>
+      <div class="disclaimer">
+        Illustration only — not a production dieline or compliant food-safety label. Final packaging must meet FSSAI requirements.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ 05 INSTAGRAM ════════════════ -->
+<div class="wrap" id="social" style="padding-top:0;">
+  <div class="eyebrow fade-up">
+    <div class="eyebrow-num">05</div>
+    <div class="eyebrow-rule"></div>
+    <div class="eyebrow-title">Instagram System</div>
+  </div>
+
+  <div class="ig-wrap fade-up">
+    <div class="ig-eyebrow">
+      <div class="ig-eyebrow-label">Post templates</div>
+      <div class="ig-eyebrow-rule"></div>
+      <div class="ig-eyebrow-label">9:16</div>
+    </div>
+
+    <!-- Swipe carousel on mobile, 3-col on desktop -->
+    <div class="ig-scroller">
+      <!-- A: Brand awareness -->
+      <div class="ig-card ig-a">
+        <div class="ig-topbar">
+          <span>@fruitflex.blr</span>
+          <div class="ig-topbar-dot"></div>
+        </div>
+        <div class="ig-headline">Your morning,<br>less prep.</div>
+        <div class="ig-visual">
+          <svg viewBox="0 0 108 112" style="width:min(80px,40%);" aria-hidden="true">
+            <circle cx="54" cy="58" r="46" fill="#164A36"/>
+            <path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#FFF7E7"/>
+            <path d="M54 34 C54 14 68 2 86 6 C86 28 72 40 54 34Z" fill="#D7E7A8"/>
+            <circle cx="38" cy="74" r="7.5" fill="#F78B56"/>
+            <circle cx="64" cy="80" r="5" fill="#F78B56" opacity=".6"/>
+          </svg>
+        </div>
+        <div class="ig-bottom">
+          <div class="ig-cta-text">Fresh daily · Yelahanka, Bengaluru</div>
+        </div>
+      </div>
+
+      <!-- B: Product CTA -->
+      <div class="ig-card ig-b">
+        <div class="ig-topbar" style="opacity:.45;">
+          <span>NEW DROP</span>
+          <div class="ig-topbar-dot" style="background:#164A36;"></div>
+        </div>
+        <div class="ig-headline">Meet your<br>daily box.</div>
+        <div class="ig-visual">
+          <div class="fruit-mosaic" aria-hidden="true">
+            <div class="mosaic-dot" style="background:#164A36;"></div>
+            <div class="mosaic-dot" style="background:#D7E7A8;"></div>
+            <div class="mosaic-dot" style="background:#E03B3B;"></div>
+            <div class="mosaic-dot" style="background:#D7E7A8;"></div>
+            <div class="mosaic-dot" style="background:#164A36;"></div>
+            <div class="mosaic-dot" style="background:#D7E7A8;"></div>
+            <div class="mosaic-dot" style="background:#E03B3B;"></div>
+            <div class="mosaic-dot" style="background:#D7E7A8;"></div>
+            <div class="mosaic-dot" style="background:#164A36;"></div>
+          </div>
+        </div>
+        <div class="ig-bottom">
+          <div class="price-stack">
+            <div class="price-row">
+              <span>Lite box</span>
+              <span class="price-val">₹79</span>
+            </div>
+            <div class="price-row">
+              <span>Regular box</span>
+              <span class="price-val">₹129</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- C: Social proof -->
+      <div class="ig-card ig-c">
+        <div class="ig-topbar" style="opacity:.3;">
+          <span>FRUITFLEX</span>
+          <div class="ig-topbar-dot" style="background:#D7E7A8;"></div>
+        </div>
+        <div class="ig-headline">Regular<br>or Lite?<br>Find your<br>everyday fit.</div>
+        <div class="ig-visual" style="flex-direction:column;gap:10px;width:100%;">
+          <div class="rating-box">
+            <div class="rating-num">★ 4.9</div>
+            <div class="rating-sub">Customer rating</div>
+          </div>
+          <div class="review-quote">"Changed how I start my morning."</div>
+        </div>
+        <div class="ig-bottom">
+          <div class="cta-button">Check your area ↗</div>
+          <div class="cta-sub">Link in bio · @fruitflex.blr</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Swipe hint (mobile only) -->
+    <div class="ig-scroll-hint" aria-hidden="true">
+      ← Swipe to see all cards →
+    </div>
+
+    <div class="ig-formats">
+      <div class="ig-formats-top">Post formats</div>
+      <div class="ig-format-tags">
+        <span class="ig-tag">Feed 1:1</span>
+        <span class="ig-tag">Reel 9:16</span>
+        <span class="ig-tag">Story 9:16</span>
+        <span class="ig-tag">Carousel</span>
+      </div>
+      <div class="ig-formats-note">Replace dot placeholders with real product photography at launch.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ 06 DO / DON'T ════════════════ -->
+<div class="wrap" id="rules" style="padding-top:0;padding-bottom:72px;">
+  <div class="eyebrow fade-up">
+    <div class="eyebrow-num">06</div>
+    <div class="eyebrow-rule"></div>
+    <div class="eyebrow-title">Do / Don't</div>
+  </div>
+
+  <div class="ddt-grid fade-up">
+    <!-- DO: Copy voice -->
+    <div class="ddt-card do">
+      <div class="ddt-top">
+        <div class="ddt-pill do">
+          <svg width="15" height="15" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#D7E7A8"/><path d="M4 8L6.8 10.8L12 5.5" stroke="#164A36" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Do
+        </div>
+        <div class="ddt-example" style="background:var(--leaf);border-radius:14px;padding:24px;color:var(--cream);text-align:center;">
+          <div style="font-size:clamp(22px,6vw,32px);font-weight:800;line-height:1.1;margin-bottom:8px;">Fresh.<br>Simple.<br>Yours.</div>
+          <div style="font-size:11px;opacity:.5;">Confident · clean · brief</div>
+        </div>
+      </div>
+      <div class="ddt-bottom">
+        <h4>Keep copy short and punchy</h4>
+        <p>Use bold claims. Let white space breathe. The brand has warmth without clutter.</p>
+      </div>
+    </div>
+
+    <!-- DON'T: Verbose -->
+    <div class="ddt-card dont">
+      <div class="ddt-top">
+        <div class="ddt-pill dont">
+          <svg width="15" height="15" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="rgba(224,59,59,.15)"/><path d="M5 5L11 11M11 5L5 11" stroke="#E03B3B" stroke-width="1.6" stroke-linecap="round"/></svg>
+          Don't
+        </div>
+        <div class="ddt-example" style="background:rgba(224,59,59,.07);border:2px dashed rgba(224,59,59,.22);border-radius:14px;padding:20px;text-align:center;">
+          <div style="font-size:13px;font-weight:500;line-height:1.65;opacity:.6;">We provide fresh organic seasonal fruits and vegetables sourced from partner farms across India, delivering right to your doorstep every single morning...</div>
+        </div>
+      </div>
+      <div class="ddt-bottom">
+        <h4 style="color:#C0392B;">Avoid verbose filler copy</h4>
+        <p>No jargon, no run-ons. If it can't be read in 3 seconds on a phone, cut it.</p>
+      </div>
+    </div>
+
+    <!-- DO: Logo BGs -->
+    <div class="ddt-card do">
+      <div class="ddt-top">
+        <div class="ddt-pill do">
+          <svg width="15" height="15" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#D7E7A8"/><path d="M4 8L6.8 10.8L12 5.5" stroke="#164A36" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Do
+        </div>
+        <div class="logo-approved">
+          <div class="logo-swatch" style="background:#164A36;">
+            <svg viewBox="0 0 108 112"><circle cx="54" cy="58" r="46" fill="#D7E7A8"/><path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#164A36"/><path d="M54 34 C54 14 68 2 86 6 C86 28 72 40 54 34Z" fill="#D7E7A8"/><circle cx="38" cy="74" r="7.5" fill="#F78B56"/></svg>
+          </div>
+          <div class="logo-swatch" style="background:#FFF7E7;border:1px solid rgba(22,74,54,.1);">
+            <svg viewBox="0 0 108 112"><circle cx="54" cy="58" r="46" fill="#164A36"/><path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#FFF7E7"/><path d="M54 34 C54 14 68 2 86 6 C86 28 72 40 54 34Z" fill="#D7E7A8"/><circle cx="38" cy="74" r="7.5" fill="#F78B56"/></svg>
+          </div>
+          <div class="logo-swatch" style="background:#F78B56;">
+            <svg viewBox="0 0 108 112"><circle cx="54" cy="58" r="46" fill="#164A36"/><path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#F78B56"/><path d="M54 34 C54 14 68 2 86 6 C86 28 72 40 54 34Z" fill="#D7E7A8"/><circle cx="38" cy="74" r="7.5" fill="#FFF7E7"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="ddt-bottom">
+        <h4>Use only approved logo backgrounds</h4>
+        <p>Leaf, Cream, or Papaya — high-contrast pairs from the colour system.</p>
+      </div>
+    </div>
+
+    <!-- DON'T: Off-palette -->
+    <div class="ddt-card dont">
+      <div class="ddt-top">
+        <div class="ddt-pill dont">
+          <svg width="15" height="15" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="rgba(224,59,59,.15)"/><path d="M5 5L11 11M11 5L5 11" stroke="#E03B3B" stroke-width="1.6" stroke-linecap="round"/></svg>
+          Don't
+        </div>
+        <div class="logo-bad">
+          <div class="logo-bad-swatch" style="background:#3B82F6;border-radius:12px;">
+            <svg viewBox="0 0 108 112"><circle cx="54" cy="58" r="46" fill="#164A36"/><path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#FFF7E7"/></svg>
+            <div class="bad-x"><svg width="8" height="8" viewBox="0 0 8 8"><path d="M1 1L7 7M7 1L1 7" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          </div>
+          <div class="logo-bad-swatch" style="background:linear-gradient(135deg,#F78B56,#D7E7A8);border-radius:12px;">
+            <svg viewBox="0 0 108 112"><circle cx="54" cy="58" r="46" fill="#164A36"/><path d="M28 58 Q28 34 54 34 Q80 34 80 58 Q80 92 28 92 Z" fill="#FFF7E7"/></svg>
+            <div class="bad-x"><svg width="8" height="8" viewBox="0 0 8 8"><path d="M1 1L7 7M7 1L1 7" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          </div>
+        </div>
+      </div>
+      <div class="ddt-bottom">
+        <h4 style="color:#C0392B;">No off-palette or gradient backgrounds</h4>
+        <p>Blue backgrounds and colour gradients behind the logo are never permitted.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ FOOTER ════════════════ -->
+<footer>
+  <div class="footer-brand">
+    <svg viewBox="0 0 60 60" width="34" aria-hidden="true">
+      <circle cx="30" cy="32" r="28" fill="#164A36"/>
+      <path d="M12 32 Q12 14 30 14 Q48 14 48 32 Q48 56 12 56 Z" fill="#FFF7E7"/>
+      <path d="M30 14 C30 2 40 -4 52 0 C52 16 42 22 30 14Z" fill="#D7E7A8"/>
+      <circle cx="20" cy="44" r="5" fill="#F78B56"/>
+      <circle cx="36" cy="48" r="3.5" fill="#F78B56" opacity=".6"/>
+    </svg>
+    <div>
+      <p>FruitFlex Brand Identity</p>
+      <small>Yelahanka, Bengaluru · 2024</small>
+    </div>
+  </div>
+  <div class="footer-copy">© 2024 FruitFlex. All rights reserved.</div>
+</footer>
+
+<script>
+  // Scroll-triggered fade-ups
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const siblings = e.target.closest('.wrap, .hero, footer')
+          ?.querySelectorAll('.fade-up:not(.in)') ?? [e.target];
+        [...siblings].forEach((el, i) =>
+          setTimeout(() => el.classList.add('in'), i * 80)
+        );
+        io.unobserve(e.target);
+      });
+    },
+    { threshold: 0.08 }
+  );
+  document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+</script>
+</body>
+</html>

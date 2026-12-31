@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/fruits/rare-indian/ramphal-bulls-heart", "destination": "/fruits/rare-indian/ramphal", "permanent": true },
+    { "source": "/fruits/rare-indian/mangosteen-india", "destination": "/fruits/rare-indian/mangosteen", "permanent": true },
+    { "source": "/fruits/exotic/dragon-fruit", "destination": "/fruits/exotic/red-dragon-fruit", "permanent": true },
+    { "source": "/fruits/indian/sitaphal-custard-apple", "destination": "/fruits/indian/balanagar-custard-apple", "permanent": true },
+    { "source": "/fruits/indian/jamun-indian-blackberry", "destination": "/fruits/indian", "permanent": false }
+  ]
+}

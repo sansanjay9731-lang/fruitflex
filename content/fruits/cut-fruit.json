@@ -1,0 +1,586 @@
+[
+  {
+    "id": "MC-1",
+    "type": "cut-fruit",
+    "name": "Minimal Cut Papaya",
+    "slug": "minimal-cut-papaya",
+    "urlPath": "/cut-fruit/minimal-cut-papaya",
+    "category": "minimal-cut-fruit",
+    "categoryLabel": "Minimal Cut Fruit",
+    "wave": 1,
+    "composition": [
+      "Ripe Red Lady papaya"
+    ],
+    "portionSizes": [
+      "200g",
+      "300g"
+    ],
+    "cutStyle": "Cubes",
+    "shelfLife": "Same day; refrigerate if not eaten immediately",
+    "hygieneNote": "Washed, peeled, and cubed in a clean prep area, chilled packing; no added sugar, salt, chaat masala, or dressing.",
+    "linkedWhole": "/fruits/indian/red-lady-papaya",
+    "delivery": {
+      "scope": "Bengaluru",
+      "preorder": "24-hour fresh harvest pre-order Bengaluru-wide",
+      "sameMorning": "Yelahanka / Bangalore North morning slots when ordered before cut-off"
+    },
+    "price": "PRICE_PENDING_APPROVAL",
+    "availability": "https://schema.org/PreOrder",
+    "imagePrompts": [
+      "sealed transparent tub of bright orange-red ripe papaya cubes, top-down view, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "close-up macro shot of juicy orange-red papaya cubes with clean bamboo fork and natural juice droplets, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "two clean sealed transparent tubs side by side showing 200g and 300g portion sizes with blank cream labels, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "chilled insulated delivery pouch with cold gel pack, sealed papaya tub with blank cream label and leaf green #164A36 accent band, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark"
+    ],
+    "negativePrompt": "cartoon, illustration, plastic wrap glare, neon colors, messy background, deformed fruit, text, watermark, hands with jewelry, added sugar, chaat masala, dressing",
+    "images": [
+      "/images/cut-fruit/minimal-cut-papaya/01-hero.webp",
+      "/images/cut-fruit/minimal-cut-papaya/02-macro.webp",
+      "/images/cut-fruit/minimal-cut-papaya/03-portion.webp",
+      "/images/cut-fruit/minimal-cut-papaya/04-pack.webp"
+    ],
+    "image": "/images/cut-fruit/minimal-cut-papaya/01-hero.webp",
+    "alt": "Minimal Cut Papaya minimal cut fruit tub — FruitFlex, Yelahanka, Bengaluru",
+    "faqs": [
+      {
+        "q": "Is FruitFlex minimal cut fruit safe to eat?",
+        "a": "FruitFlex minimal cut fruit is washed, peeled, cut in a clean preparation area, packed in a sealed chilled tub, and delivered fresh. We do not add sugar, salt, chaat masala, or dressing. Consume the same day and refrigerate if not eaten immediately."
+      },
+      {
+        "q": "How long does minimal cut fruit last?",
+        "a": "Minimal cut fruit is intended for same-day consumption. If you cannot eat it immediately, keep the sealed tub refrigerated and consume within a few hours. It is not meant for multi-day storage."
+      },
+      {
+        "q": "When is minimal cut fruit delivered in Bengaluru?",
+        "a": "Minimal cut fruit is available on 24-hour fresh harvest pre-order across Bengaluru, with same-morning delivery slots in Yelahanka and Bangalore North when ordered before the daily cut-off."
+      },
+      {
+        "q": "What portion sizes are available for minimal cut fruit?",
+        "a": "Portions vary by fruit: 150g or 250g for pomegranate and dragon fruit, 200g or 300g for papaya, pineapple, muskmelon, and guava, 250g or 400g for watermelon and seasonal mix, and a 2x200g duo tub."
+      },
+      {
+        "q": "Do you add sugar, salt, or chaat masala to cut fruit?",
+        "a": "No. FruitFlex minimal cut fruit is plain chilled cut fruit. We do not add sugar, salt, chaat masala, dressing, or preservatives."
+      }
+    ]
+  },
+  {
+    "id": "MC-2",
+    "type": "cut-fruit",
+    "name": "Minimal Cut Pineapple",
+    "slug": "minimal-cut-pineapple",
+    "urlPath": "/cut-fruit/minimal-cut-pineapple",
+    "category": "minimal-cut-fruit",
+    "categoryLabel": "Minimal Cut Fruit",
+    "wave": 1,
+    "composition": [
+      "Ripe Queen/Kew pineapple"
+    ],
+    "portionSizes": [
+      "200g",
+      "300g"
+    ],
+    "cutStyle": "Chunks (core removed)",
+    "shelfLife": "Same day; refrigerate if not eaten immediately",
+    "hygieneNote": "Exterior washed before peeling, cored and cut into clean golden chunks; chilled; no added sugar, salt, or dressing.",
+    "linkedWhole": "/fruits/seasonal/pineapple-queen",
+    "delivery": {
+      "scope": "Bengaluru",
+      "preorder": "24-hour fresh harvest pre-order Bengaluru-wide",
+      "sameMorning": "Yelahanka / Bangalore North morning slots when ordered before cut-off"
+    },
+    "price": "PRICE_PENDING_APPROVAL",
+    "availability": "https://schema.org/PreOrder",
+    "imagePrompts": [
+      "sealed transparent tub of bright golden-yellow cored pineapple chunks, top-down angle, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "close-up macro view of crisp fibrous golden pineapple chunks glistening lightly with natural juice, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "two clean sealed transparent tubs side by side showing 200g and 300g pineapple portions with blank cream labels, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "chilled insulated delivery pouch with gel pack and sealed pineapple tub with blank cream label and leaf green #164A36 accent, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark"
+    ],
+    "negativePrompt": "cartoon, illustration, plastic wrap glare, neon colors, messy background, deformed fruit, text, watermark, hands with jewelry, added sugar, chaat masala, dressing",
+    "images": [
+      "/images/cut-fruit/minimal-cut-pineapple/01-hero.webp",
+      "/images/cut-fruit/minimal-cut-pineapple/02-macro.webp",
+      "/images/cut-fruit/minimal-cut-pineapple/03-portion.webp",
+      "/images/cut-fruit/minimal-cut-pineapple/04-pack.webp"
+    ],
+    "image": "/images/cut-fruit/minimal-cut-pineapple/01-hero.webp",
+    "alt": "Minimal Cut Pineapple minimal cut fruit tub — FruitFlex, Yelahanka, Bengaluru",
+    "faqs": [
+      {
+        "q": "Is FruitFlex minimal cut fruit safe to eat?",
+        "a": "FruitFlex minimal cut fruit is washed, peeled, cut in a clean preparation area, packed in a sealed chilled tub, and delivered fresh. We do not add sugar, salt, chaat masala, or dressing. Consume the same day and refrigerate if not eaten immediately."
+      },
+      {
+        "q": "How long does minimal cut fruit last?",
+        "a": "Minimal cut fruit is intended for same-day consumption. If you cannot eat it immediately, keep the sealed tub refrigerated and consume within a few hours. It is not meant for multi-day storage."
+      },
+      {
+        "q": "When is minimal cut fruit delivered in Bengaluru?",
+        "a": "Minimal cut fruit is available on 24-hour fresh harvest pre-order across Bengaluru, with same-morning delivery slots in Yelahanka and Bangalore North when ordered before the daily cut-off."
+      },
+      {
+        "q": "What portion sizes are available for minimal cut fruit?",
+        "a": "Portions vary by fruit: 150g or 250g for pomegranate and dragon fruit, 200g or 300g for papaya, pineapple, muskmelon, and guava, 250g or 400g for watermelon and seasonal mix, and a 2x200g duo tub."
+      },
+      {
+        "q": "Do you add sugar, salt, or chaat masala to cut fruit?",
+        "a": "No. FruitFlex minimal cut fruit is plain chilled cut fruit. We do not add sugar, salt, chaat masala, dressing, or preservatives."
+      }
+    ]
+  },
+  {
+    "id": "MC-3",
+    "type": "cut-fruit",
+    "name": "Minimal Cut Watermelon",
+    "slug": "minimal-cut-watermelon",
+    "urlPath": "/cut-fruit/minimal-cut-watermelon",
+    "category": "minimal-cut-fruit",
+    "categoryLabel": "Minimal Cut Fruit",
+    "wave": 1,
+    "composition": [
+      "Seedless red watermelon"
+    ],
+    "portionSizes": [
+      "250g",
+      "400g"
+    ],
+    "cutStyle": "Cubes (rind removed)",
+    "shelfLife": "Same day; refrigerate if not eaten immediately",
+    "hygieneNote": "Rind removed cleanly, cubed crisp from seedless red melons; chilled; zero chaat masala or preservatives.",
+    "linkedWhole": "/fruits/seasonal/seedless-black-watermelon",
+    "delivery": {
+      "scope": "Bengaluru",
+      "preorder": "24-hour fresh harvest pre-order Bengaluru-wide",
+      "sameMorning": "Yelahanka / Bangalore North morning slots when ordered before cut-off"
+    },
+    "price": "PRICE_PENDING_APPROVAL",
+    "availability": "https://schema.org/PreOrder",
+    "imagePrompts": [
+      "sealed transparent tub of deep crimson-red seedless watermelon cubes, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "close-up macro shot of crisp wet seedless watermelon cubes with zero black seeds, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "two clean sealed transparent tubs side by side showing 250g and 400g watermelon portions with blank cream labels, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "chilled insulated delivery pouch with gel pack and sealed watermelon tub with blank cream label and leaf green #164A36 accent, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark"
+    ],
+    "negativePrompt": "cartoon, illustration, plastic wrap glare, neon colors, messy background, deformed fruit, text, watermark, hands with jewelry, added sugar, chaat masala, dressing",
+    "images": [
+      "/images/cut-fruit/minimal-cut-watermelon/01-hero.webp",
+      "/images/cut-fruit/minimal-cut-watermelon/02-macro.webp",
+      "/images/cut-fruit/minimal-cut-watermelon/03-portion.webp",
+      "/images/cut-fruit/minimal-cut-watermelon/04-pack.webp"
+    ],
+    "image": "/images/cut-fruit/minimal-cut-watermelon/01-hero.webp",
+    "alt": "Minimal Cut Watermelon minimal cut fruit tub — FruitFlex, Yelahanka, Bengaluru",
+    "faqs": [
+      {
+        "q": "Is FruitFlex minimal cut fruit safe to eat?",
+        "a": "FruitFlex minimal cut fruit is washed, peeled, cut in a clean preparation area, packed in a sealed chilled tub, and delivered fresh. We do not add sugar, salt, chaat masala, or dressing. Consume the same day and refrigerate if not eaten immediately."
+      },
+      {
+        "q": "How long does minimal cut fruit last?",
+        "a": "Minimal cut fruit is intended for same-day consumption. If you cannot eat it immediately, keep the sealed tub refrigerated and consume within a few hours. It is not meant for multi-day storage."
+      },
+      {
+        "q": "When is minimal cut fruit delivered in Bengaluru?",
+        "a": "Minimal cut fruit is available on 24-hour fresh harvest pre-order across Bengaluru, with same-morning delivery slots in Yelahanka and Bangalore North when ordered before the daily cut-off."
+      },
+      {
+        "q": "What portion sizes are available for minimal cut fruit?",
+        "a": "Portions vary by fruit: 150g or 250g for pomegranate and dragon fruit, 200g or 300g for papaya, pineapple, muskmelon, and guava, 250g or 400g for watermelon and seasonal mix, and a 2x200g duo tub."
+      },
+      {
+        "q": "Do you add sugar, salt, or chaat masala to cut fruit?",
+        "a": "No. FruitFlex minimal cut fruit is plain chilled cut fruit. We do not add sugar, salt, chaat masala, dressing, or preservatives."
+      }
+    ]
+  },
+  {
+    "id": "MC-4",
+    "type": "cut-fruit",
+    "name": "Minimal Cut Muskmelon",
+    "slug": "minimal-cut-muskmelon",
+    "urlPath": "/cut-fruit/minimal-cut-muskmelon",
+    "category": "minimal-cut-fruit",
+    "categoryLabel": "Minimal Cut Fruit",
+    "wave": 1,
+    "composition": [
+      "Ripe netted muskmelon"
+    ],
+    "portionSizes": [
+      "200g",
+      "300g"
+    ],
+    "cutStyle": "Cubes (seeds & rind removed)",
+    "shelfLife": "Same day; refrigerate if not eaten immediately",
+    "hygieneNote": "Rind and seeds removed, cubed fresh in clean prep area; chilled; plain cut fruit with zero add-ons.",
+    "linkedWhole": "/fruits/seasonal/muskmelon",
+    "delivery": {
+      "scope": "Bengaluru",
+      "preorder": "24-hour fresh harvest pre-order Bengaluru-wide",
+      "sameMorning": "Yelahanka / Bangalore North morning slots when ordered before cut-off"
+    },
+    "price": "PRICE_PENDING_APPROVAL",
+    "availability": "https://schema.org/PreOrder",
+    "imagePrompts": [
+      "sealed transparent tub of fragrant pale-orange muskmelon cubes, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "close-up macro view of soft juicy orange muskmelon cubes, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "two clean sealed transparent tubs side by side showing 200g and 300g muskmelon portions with blank cream labels, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "chilled insulated pouch with gel pack and sealed muskmelon tub with blank cream label and leaf green #164A36 accent, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark"
+    ],
+    "negativePrompt": "cartoon, illustration, plastic wrap glare, neon colors, messy background, deformed fruit, text, watermark, hands with jewelry, added sugar, chaat masala, dressing",
+    "images": [
+      "/images/cut-fruit/minimal-cut-muskmelon/01-hero.webp",
+      "/images/cut-fruit/minimal-cut-muskmelon/02-macro.webp",
+      "/images/cut-fruit/minimal-cut-muskmelon/03-portion.webp",
+      "/images/cut-fruit/minimal-cut-muskmelon/04-pack.webp"
+    ],
+    "image": "/images/cut-fruit/minimal-cut-muskmelon/01-hero.webp",
+    "alt": "Minimal Cut Muskmelon minimal cut fruit tub — FruitFlex, Yelahanka, Bengaluru",
+    "faqs": [
+      {
+        "q": "Is FruitFlex minimal cut fruit safe to eat?",
+        "a": "FruitFlex minimal cut fruit is washed, peeled, cut in a clean preparation area, packed in a sealed chilled tub, and delivered fresh. We do not add sugar, salt, chaat masala, or dressing. Consume the same day and refrigerate if not eaten immediately."
+      },
+      {
+        "q": "How long does minimal cut fruit last?",
+        "a": "Minimal cut fruit is intended for same-day consumption. If you cannot eat it immediately, keep the sealed tub refrigerated and consume within a few hours. It is not meant for multi-day storage."
+      },
+      {
+        "q": "When is minimal cut fruit delivered in Bengaluru?",
+        "a": "Minimal cut fruit is available on 24-hour fresh harvest pre-order across Bengaluru, with same-morning delivery slots in Yelahanka and Bangalore North when ordered before the daily cut-off."
+      },
+      {
+        "q": "What portion sizes are available for minimal cut fruit?",
+        "a": "Portions vary by fruit: 150g or 250g for pomegranate and dragon fruit, 200g or 300g for papaya, pineapple, muskmelon, and guava, 250g or 400g for watermelon and seasonal mix, and a 2x200g duo tub."
+      },
+      {
+        "q": "Do you add sugar, salt, or chaat masala to cut fruit?",
+        "a": "No. FruitFlex minimal cut fruit is plain chilled cut fruit. We do not add sugar, salt, chaat masala, dressing, or preservatives."
+      }
+    ]
+  },
+  {
+    "id": "MC-5",
+    "type": "cut-fruit",
+    "name": "Minimal Cut Pomegranate",
+    "slug": "minimal-cut-pomegranate",
+    "urlPath": "/cut-fruit/minimal-cut-pomegranate",
+    "category": "minimal-cut-fruit",
+    "categoryLabel": "Minimal Cut Fruit",
+    "wave": 2,
+    "composition": [
+      "Bhagwa pomegranate arils"
+    ],
+    "portionSizes": [
+      "150g",
+      "250g"
+    ],
+    "cutStyle": "Freshly deseeded ruby arils",
+    "shelfLife": "Same day; refrigerate if not eaten immediately",
+    "hygieneNote": "Hand-deseeded Bhagwa pomegranate arils only with zero pith; chilled; no added salt or chaat masala.",
+    "linkedWhole": "/fruits/indian/bhagwa-pomegranate",
+    "delivery": {
+      "scope": "Bengaluru",
+      "preorder": "24-hour fresh harvest pre-order Bengaluru-wide",
+      "sameMorning": "Yelahanka / Bangalore North morning slots when ordered before cut-off"
+    },
+    "price": "PRICE_PENDING_APPROVAL",
+    "availability": "https://schema.org/PreOrder",
+    "imagePrompts": [
+      "sealed transparent tub packed with glossy ruby-red Bhagwa pomegranate arils, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "close-up macro shot of jewel-like ruby pomegranate arils with crisp light highlights, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "two clean sealed transparent tubs side by side showing 150g and 250g aril portions with blank cream labels, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "chilled insulated pouch with gel pack and sealed pomegranate tub with blank cream label and leaf green #164A36 accent, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark"
+    ],
+    "negativePrompt": "cartoon, illustration, plastic wrap glare, neon colors, messy background, deformed fruit, text, watermark, hands with jewelry, added sugar, chaat masala, dressing",
+    "images": [
+      "/images/cut-fruit/minimal-cut-pomegranate/01-hero.webp",
+      "/images/cut-fruit/minimal-cut-pomegranate/02-macro.webp",
+      "/images/cut-fruit/minimal-cut-pomegranate/03-portion.webp",
+      "/images/cut-fruit/minimal-cut-pomegranate/04-pack.webp"
+    ],
+    "image": "/images/cut-fruit/minimal-cut-pomegranate/01-hero.webp",
+    "alt": "Minimal Cut Pomegranate minimal cut fruit tub — FruitFlex, Yelahanka, Bengaluru",
+    "faqs": [
+      {
+        "q": "Is FruitFlex minimal cut fruit safe to eat?",
+        "a": "FruitFlex minimal cut fruit is washed, peeled, cut in a clean preparation area, packed in a sealed chilled tub, and delivered fresh. We do not add sugar, salt, chaat masala, or dressing. Consume the same day and refrigerate if not eaten immediately."
+      },
+      {
+        "q": "How long does minimal cut fruit last?",
+        "a": "Minimal cut fruit is intended for same-day consumption. If you cannot eat it immediately, keep the sealed tub refrigerated and consume within a few hours. It is not meant for multi-day storage."
+      },
+      {
+        "q": "When is minimal cut fruit delivered in Bengaluru?",
+        "a": "Minimal cut fruit is available on 24-hour fresh harvest pre-order across Bengaluru, with same-morning delivery slots in Yelahanka and Bangalore North when ordered before the daily cut-off."
+      },
+      {
+        "q": "What portion sizes are available for minimal cut fruit?",
+        "a": "Portions vary by fruit: 150g or 250g for pomegranate and dragon fruit, 200g or 300g for papaya, pineapple, muskmelon, and guava, 250g or 400g for watermelon and seasonal mix, and a 2x200g duo tub."
+      },
+      {
+        "q": "Do you add sugar, salt, or chaat masala to cut fruit?",
+        "a": "No. FruitFlex minimal cut fruit is plain chilled cut fruit. We do not add sugar, salt, chaat masala, dressing, or preservatives."
+      }
+    ]
+  },
+  {
+    "id": "MC-6",
+    "type": "cut-fruit",
+    "name": "Minimal Cut Guava",
+    "slug": "minimal-cut-guava",
+    "urlPath": "/cut-fruit/minimal-cut-guava",
+    "category": "minimal-cut-fruit",
+    "categoryLabel": "Minimal Cut Fruit",
+    "wave": 2,
+    "composition": [
+      "Ripe Allahabad Safeda / Thai Pink guava"
+    ],
+    "portionSizes": [
+      "200g",
+      "300g"
+    ],
+    "cutStyle": "Wedges (seeds optionally removed)",
+    "shelfLife": "Same day; refrigerate if not eaten immediately",
+    "hygieneNote": "Washed, sliced into crisp clean wedges; chilled; strictly no added salt, chili powder, or chaat masala.",
+    "linkedWhole": "/fruits/indian/allahabad-safeda-guava",
+    "delivery": {
+      "scope": "Bengaluru",
+      "preorder": "24-hour fresh harvest pre-order Bengaluru-wide",
+      "sameMorning": "Yelahanka / Bangalore North morning slots when ordered before cut-off"
+    },
+    "price": "PRICE_PENDING_APPROVAL",
+    "availability": "https://schema.org/PreOrder",
+    "imagePrompts": [
+      "sealed transparent tub of crisp pale green-white and blush-pink guava wedges, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "close-up macro view of fresh crisp guava wedges showing delicate texture, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "two clean sealed transparent tubs side by side showing 200g and 300g guava wedge portions with blank cream labels, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "chilled insulated pouch with gel pack and sealed guava tub with blank cream label and leaf green #164A36 accent, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark"
+    ],
+    "negativePrompt": "cartoon, illustration, plastic wrap glare, neon colors, messy background, deformed fruit, text, watermark, hands with jewelry, added sugar, chaat masala, dressing",
+    "images": [
+      "/images/cut-fruit/minimal-cut-guava/01-hero.webp",
+      "/images/cut-fruit/minimal-cut-guava/02-macro.webp",
+      "/images/cut-fruit/minimal-cut-guava/03-portion.webp",
+      "/images/cut-fruit/minimal-cut-guava/04-pack.webp"
+    ],
+    "image": "/images/cut-fruit/minimal-cut-guava/01-hero.webp",
+    "alt": "Minimal Cut Guava minimal cut fruit tub — FruitFlex, Yelahanka, Bengaluru",
+    "faqs": [
+      {
+        "q": "Is FruitFlex minimal cut fruit safe to eat?",
+        "a": "FruitFlex minimal cut fruit is washed, peeled, cut in a clean preparation area, packed in a sealed chilled tub, and delivered fresh. We do not add sugar, salt, chaat masala, or dressing. Consume the same day and refrigerate if not eaten immediately."
+      },
+      {
+        "q": "How long does minimal cut fruit last?",
+        "a": "Minimal cut fruit is intended for same-day consumption. If you cannot eat it immediately, keep the sealed tub refrigerated and consume within a few hours. It is not meant for multi-day storage."
+      },
+      {
+        "q": "When is minimal cut fruit delivered in Bengaluru?",
+        "a": "Minimal cut fruit is available on 24-hour fresh harvest pre-order across Bengaluru, with same-morning delivery slots in Yelahanka and Bangalore North when ordered before the daily cut-off."
+      },
+      {
+        "q": "What portion sizes are available for minimal cut fruit?",
+        "a": "Portions vary by fruit: 150g or 250g for pomegranate and dragon fruit, 200g or 300g for papaya, pineapple, muskmelon, and guava, 250g or 400g for watermelon and seasonal mix, and a 2x200g duo tub."
+      },
+      {
+        "q": "Do you add sugar, salt, or chaat masala to cut fruit?",
+        "a": "No. FruitFlex minimal cut fruit is plain chilled cut fruit. We do not add sugar, salt, chaat masala, dressing, or preservatives."
+      }
+    ]
+  },
+  {
+    "id": "MC-7",
+    "type": "cut-fruit",
+    "name": "Minimal Cut Seasonal Mix",
+    "slug": "minimal-cut-seasonal-mix",
+    "urlPath": "/cut-fruit/minimal-cut-seasonal-mix",
+    "category": "minimal-cut-fruit",
+    "categoryLabel": "Minimal Cut Fruit",
+    "wave": 1,
+    "composition": [
+      "Papaya + pineapple + watermelon or muskmelon (2–3 fruits, seasonal)"
+    ],
+    "portionSizes": [
+      "250g",
+      "400g"
+    ],
+    "cutStyle": "Mixed clean cubes",
+    "shelfLife": "Same day; refrigerate if not eaten immediately",
+    "hygieneNote": "Same-morning seasonal mix of 2–3 plain cut fruits; chilled; zero dressings, zero sprouts, zero sugar or salt.",
+    "linkedWhole": "/fruits/indian/red-lady-papaya",
+    "delivery": {
+      "scope": "Bengaluru",
+      "preorder": "24-hour fresh harvest pre-order Bengaluru-wide",
+      "sameMorning": "Yelahanka / Bangalore North morning slots when ordered before cut-off"
+    },
+    "price": "PRICE_PENDING_APPROVAL",
+    "availability": "https://schema.org/PreOrder",
+    "imagePrompts": [
+      "sealed transparent tub filled with neat colourful papaya, golden pineapple, and red watermelon cubes, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "close-up macro view of mixed papaya, pineapple, and melon cubes with delicate natural juice droplets, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "two clean sealed transparent tubs side by side showing 250g and 400g seasonal mix portions with blank cream labels, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "chilled insulated delivery pouch with gel pack and sealed seasonal mix tub with blank cream label and leaf green #164A36 accent, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark"
+    ],
+    "negativePrompt": "cartoon, illustration, plastic wrap glare, neon colors, messy background, deformed fruit, text, watermark, hands with jewelry, added sugar, chaat masala, dressing",
+    "images": [
+      "/images/cut-fruit/minimal-cut-seasonal-mix/01-hero.webp",
+      "/images/cut-fruit/minimal-cut-seasonal-mix/02-macro.webp",
+      "/images/cut-fruit/minimal-cut-seasonal-mix/03-portion.webp",
+      "/images/cut-fruit/minimal-cut-seasonal-mix/04-pack.webp"
+    ],
+    "image": "/images/cut-fruit/minimal-cut-seasonal-mix/01-hero.webp",
+    "alt": "Minimal Cut Seasonal Mix minimal cut fruit tub — FruitFlex, Yelahanka, Bengaluru",
+    "faqs": [
+      {
+        "q": "Is FruitFlex minimal cut fruit safe to eat?",
+        "a": "FruitFlex minimal cut fruit is washed, peeled, cut in a clean preparation area, packed in a sealed chilled tub, and delivered fresh. We do not add sugar, salt, chaat masala, or dressing. Consume the same day and refrigerate if not eaten immediately."
+      },
+      {
+        "q": "How long does minimal cut fruit last?",
+        "a": "Minimal cut fruit is intended for same-day consumption. If you cannot eat it immediately, keep the sealed tub refrigerated and consume within a few hours. It is not meant for multi-day storage."
+      },
+      {
+        "q": "When is minimal cut fruit delivered in Bengaluru?",
+        "a": "Minimal cut fruit is available on 24-hour fresh harvest pre-order across Bengaluru, with same-morning delivery slots in Yelahanka and Bangalore North when ordered before the daily cut-off."
+      },
+      {
+        "q": "What portion sizes are available for minimal cut fruit?",
+        "a": "Portions vary by fruit: 150g or 250g for pomegranate and dragon fruit, 200g or 300g for papaya, pineapple, muskmelon, and guava, 250g or 400g for watermelon and seasonal mix, and a 2x200g duo tub."
+      },
+      {
+        "q": "Do you add sugar, salt, or chaat masala to cut fruit?",
+        "a": "No. FruitFlex minimal cut fruit is plain chilled cut fruit. We do not add sugar, salt, chaat masala, dressing, or preservatives."
+      }
+    ]
+  },
+  {
+    "id": "MC-8",
+    "type": "cut-fruit",
+    "name": "Minimal Cut Dragon Fruit",
+    "slug": "minimal-cut-dragon-fruit",
+    "urlPath": "/cut-fruit/minimal-cut-dragon-fruit",
+    "category": "minimal-cut-fruit",
+    "categoryLabel": "Minimal Cut Fruit",
+    "wave": 2,
+    "composition": [
+      "Red or white dragon fruit"
+    ],
+    "portionSizes": [
+      "150g",
+      "250g"
+    ],
+    "cutStyle": "Cubes (skin removed)",
+    "shelfLife": "Same day; refrigerate if not eaten immediately",
+    "hygieneNote": "Leathery skin peeled cleanly, cubed fresh; chilled; zero dressings or sweeteners.",
+    "linkedWhole": "/fruits/exotic/white-dragon-fruit",
+    "delivery": {
+      "scope": "Bengaluru",
+      "preorder": "24-hour fresh harvest pre-order Bengaluru-wide",
+      "sameMorning": "Yelahanka / Bangalore North morning slots when ordered before cut-off"
+    },
+    "price": "PRICE_PENDING_APPROVAL",
+    "availability": "https://schema.org/PreOrder",
+    "imagePrompts": [
+      "sealed transparent tub of crisp white dragon fruit cubes dotted with black seeds, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "close-up macro view of translucent white pitahaya cubes with fine black seeds, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "two clean sealed transparent tubs side by side showing 150g and 250g portions with blank cream labels, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "chilled insulated pouch with gel pack and sealed dragon fruit tub with blank cream label and leaf green #164A36 accent, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark"
+    ],
+    "negativePrompt": "cartoon, illustration, plastic wrap glare, neon colors, messy background, deformed fruit, text, watermark, hands with jewelry, added sugar, chaat masala, dressing",
+    "images": [
+      "/images/cut-fruit/minimal-cut-dragon-fruit/01-hero.webp",
+      "/images/cut-fruit/minimal-cut-dragon-fruit/02-macro.webp",
+      "/images/cut-fruit/minimal-cut-dragon-fruit/03-portion.webp",
+      "/images/cut-fruit/minimal-cut-dragon-fruit/04-pack.webp"
+    ],
+    "image": "/images/cut-fruit/minimal-cut-dragon-fruit/01-hero.webp",
+    "alt": "Minimal Cut Dragon Fruit minimal cut fruit tub — FruitFlex, Yelahanka, Bengaluru",
+    "faqs": [
+      {
+        "q": "Is FruitFlex minimal cut fruit safe to eat?",
+        "a": "FruitFlex minimal cut fruit is washed, peeled, cut in a clean preparation area, packed in a sealed chilled tub, and delivered fresh. We do not add sugar, salt, chaat masala, or dressing. Consume the same day and refrigerate if not eaten immediately."
+      },
+      {
+        "q": "How long does minimal cut fruit last?",
+        "a": "Minimal cut fruit is intended for same-day consumption. If you cannot eat it immediately, keep the sealed tub refrigerated and consume within a few hours. It is not meant for multi-day storage."
+      },
+      {
+        "q": "When is minimal cut fruit delivered in Bengaluru?",
+        "a": "Minimal cut fruit is available on 24-hour fresh harvest pre-order across Bengaluru, with same-morning delivery slots in Yelahanka and Bangalore North when ordered before the daily cut-off."
+      },
+      {
+        "q": "What portion sizes are available for minimal cut fruit?",
+        "a": "Portions vary by fruit: 150g or 250g for pomegranate and dragon fruit, 200g or 300g for papaya, pineapple, muskmelon, and guava, 250g or 400g for watermelon and seasonal mix, and a 2x200g duo tub."
+      },
+      {
+        "q": "Do you add sugar, salt, or chaat masala to cut fruit?",
+        "a": "No. FruitFlex minimal cut fruit is plain chilled cut fruit. We do not add sugar, salt, chaat masala, dressing, or preservatives."
+      }
+    ]
+  },
+  {
+    "id": "MC-9",
+    "type": "cut-fruit",
+    "name": "Minimal Cut Duo Tub",
+    "slug": "minimal-cut-duo-tub",
+    "urlPath": "/cut-fruit/minimal-cut-duo-tub",
+    "category": "minimal-cut-fruit",
+    "categoryLabel": "Minimal Cut Fruit",
+    "wave": 1,
+    "composition": [
+      "Two 200g tubs: choose 2 from papaya, pineapple, watermelon, muskmelon"
+    ],
+    "portionSizes": [
+      "2 × 200g"
+    ],
+    "cutStyle": "Paired single-fruit tubs",
+    "shelfLife": "Same day; refrigerate if not eaten immediately",
+    "hygieneNote": "Two sealed 200g tubs packed fresh same morning so flavors never mix before eating; chilled; no dressing.",
+    "linkedWhole": "/fruits/seasonal/muskmelon",
+    "delivery": {
+      "scope": "Bengaluru",
+      "preorder": "24-hour fresh harvest pre-order Bengaluru-wide",
+      "sameMorning": "Yelahanka / Bangalore North morning slots when ordered before cut-off"
+    },
+    "price": "PRICE_PENDING_APPROVAL",
+    "availability": "https://schema.org/PreOrder",
+    "imagePrompts": [
+      "two sealed transparent 200g tubs side by side showing contrasting bright red watermelon cubes and golden pineapple chunks, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "overhead angle of two open minimal cut fruit tubs filled with fresh single-fruit cubes, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "paired 2x200g transparent tub bundle set neatly on warm cream #FFF7E7 stone with blank cream labels, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark",
+      "insulated chilled delivery pouch holding two 200g tubs with gel pack, blank cream label and leaf green #164A36 accent, ultra-realistic editorial food photography, natural morning light, shallow depth of field, 85mm lens, cream #FFF7E7 background with leaf green #164A36 accent, clean sealed transparent tub with blank cream label, premium organic e-commerce, 4:5 aspect ratio, no text, no watermark"
+    ],
+    "negativePrompt": "cartoon, illustration, plastic wrap glare, neon colors, messy background, deformed fruit, text, watermark, hands with jewelry, added sugar, chaat masala, dressing",
+    "images": [
+      "/images/cut-fruit/minimal-cut-duo-tub/01-hero.webp",
+      "/images/cut-fruit/minimal-cut-duo-tub/02-macro.webp",
+      "/images/cut-fruit/minimal-cut-duo-tub/03-portion.webp",
+      "/images/cut-fruit/minimal-cut-duo-tub/04-pack.webp"
+    ],
+    "image": "/images/cut-fruit/minimal-cut-duo-tub/01-hero.webp",
+    "alt": "Minimal Cut Duo Tub minimal cut fruit tub — FruitFlex, Yelahanka, Bengaluru",
+    "faqs": [
+      {
+        "q": "Is FruitFlex minimal cut fruit safe to eat?",
+        "a": "FruitFlex minimal cut fruit is washed, peeled, cut in a clean preparation area, packed in a sealed chilled tub, and delivered fresh. We do not add sugar, salt, chaat masala, or dressing. Consume the same day and refrigerate if not eaten immediately."
+      },
+      {
+        "q": "How long does minimal cut fruit last?",
+        "a": "Minimal cut fruit is intended for same-day consumption. If you cannot eat it immediately, keep the sealed tub refrigerated and consume within a few hours. It is not meant for multi-day storage."
+      },
+      {
+        "q": "When is minimal cut fruit delivered in Bengaluru?",
+        "a": "Minimal cut fruit is available on 24-hour fresh harvest pre-order across Bengaluru, with same-morning delivery slots in Yelahanka and Bangalore North when ordered before the daily cut-off."
+      },
+      {
+        "q": "What portion sizes are available for minimal cut fruit?",
+        "a": "Portions vary by fruit: 150g or 250g for pomegranate and dragon fruit, 200g or 300g for papaya, pineapple, muskmelon, and guava, 250g or 400g for watermelon and seasonal mix, and a 2x200g duo tub."
+      },
+      {
+        "q": "Do you add sugar, salt, or chaat masala to cut fruit?",
+        "a": "No. FruitFlex minimal cut fruit is plain chilled cut fruit. We do not add sugar, salt, chaat masala, dressing, or preservatives."
+      }
+    ]
+  }
+]

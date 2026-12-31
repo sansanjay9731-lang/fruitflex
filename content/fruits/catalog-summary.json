@@ -1,0 +1,51 @@
+{
+  "totalWhole": 140,
+  "totalCut": 9,
+  "grandTotal": 149,
+  "countsByCategory": {
+    "indian": 40,
+    "rare-indian": 26,
+    "exotic": 61,
+    "seasonal": 13,
+    "minimal-cut-fruit": 9
+  },
+  "wave1Count": {
+    "whole": 24,
+    "cut": 6,
+    "total": 30
+  },
+  "wave1WholeSlugs": [
+    "indian/alphonso-mango",
+    "indian/kesar-mango",
+    "indian/langra-mango",
+    "indian/dasheri-mango",
+    "indian/banganapalli-mango",
+    "indian/imam-pasand-mango",
+    "indian/bhagwa-pomegranate",
+    "indian/nashik-red-globe-grapes",
+    "indian/nagpur-orange",
+    "indian/allahabad-safeda-guava",
+    "indian/kalipatti-sapota",
+    "indian/balanagar-custard-apple",
+    "indian/red-lady-papaya",
+    "indian/nendran-banana",
+    "indian/mosambi",
+    "indian/indian-pomelo",
+    "rare-indian/ramphal",
+    "rare-indian/lakshman-phal-soursop",
+    "rare-indian/mangosteen",
+    "rare-indian/durian",
+    "exotic/red-dragon-fruit",
+    "exotic/white-dragon-fruit",
+    "exotic/hass-avocado",
+    "exotic/green-kiwi"
+  ],
+  "wave1CutSlugs": [
+    "minimal-cut-papaya",
+    "minimal-cut-pineapple",
+    "minimal-cut-watermelon",
+    "minimal-cut-muskmelon",
+    "minimal-cut-seasonal-mix",
+    "minimal-cut-duo-tub"
+  ]
+}

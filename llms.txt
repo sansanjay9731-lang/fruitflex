@@ -1,0 +1,65 @@
+# FruitFlex — Indian, Rare & Exotic Fruits Store in Bengaluru (24h Fresh Harvest Pre-Order)
+
+> FruitFlex is a curated whole-fruit store serving all of Bengaluru strictly on a pre-order basis from our central hub in Yelahanka (560064), founded by Prema. Master catalog: 140 whole fruits (40 Indian Heritage & GI, 26 Rare Indian, 61 Exotic, 13 Seasonal) + 9 plain chilled minimal cut-fruit SKUs (MC-1 to MC-9), rolling out in Waves 1–3 with 24-hour fresh harvest pre-order delivery across Bengaluru.
+
+## Store & Pre-Order Funnel
+- [Home](https://www.fruitflex.in/): Storefront overview, 3-step pre-order funnel, Wave 1 showcase, Quick-Commerce vs 24h Pre-Order comparison & Founder note.
+- [3-Step Pre-Order Funnel](https://www.fruitflex.in/preorder): Interactive Bengaluru zone selector, Wave 1 fruit/cut-tub picker & morning delivery slot confirmation.
+- [Full Master Catalog (149 SKUs)](https://www.fruitflex.in/store): Filterable catalog of Indian Heritage, Rare Indian, Exotic, Seasonal & Minimal Cut Fruit.
+- [Seasonal Calendar](https://www.fruitflex.in/seasonal-calendar): Karnataka & all-India month-by-month harvest guide.
+- [About Prema, Founder](https://www.fruitflex.in/about/prema): Prema's 24-hour fresh harvest curation story.
+
+## Indian Heritage & GI Fruits
+- [Indian Heritage Category Hub (40 Varieties)](https://www.fruitflex.in/fruits/indian): All 40 Indian heritage & GI fruits.
+- [Alphonso Mango (Hapus)](https://www.fruitflex.in/fruits/indian/alphonso-mango): Ratnagiri & Devgad, Maharashtra (March – May).
+- [Kesar Mango](https://www.fruitflex.in/fruits/indian/kesar-mango): Junagadh & Gir Foothills, Gujarat (April – June).
+- [Langra Mango](https://www.fruitflex.in/fruits/indian/langra-mango): Varanasi & North India Belts (June – July).
+- [Dasheri Mango](https://www.fruitflex.in/fruits/indian/dasheri-mango): Malihabad & Lucknow Belt, Uttar Pradesh (June – July).
+- [Banganapalli Mango](https://www.fruitflex.in/fruits/indian/banganapalli-mango): Kurnool & Andhra / Telangana Belts (April – June).
+- [Imam Pasand Mango](https://www.fruitflex.in/fruits/indian/imam-pasand-mango): Tamil Nadu & Andhra Heritage Orchards (May – June).
+- [Bhagwa Pomegranate](https://www.fruitflex.in/fruits/indian/bhagwa-pomegranate): Solapur, Nashik & North Karnataka (Year-round (Peak Aug – Feb)).
+- [Nashik Red Globe Grapes](https://www.fruitflex.in/fruits/indian/nashik-red-globe-grapes): Nashik Valley, Maharashtra (December – April).
+- [Nagpur Orange](https://www.fruitflex.in/fruits/indian/nagpur-orange): Nagpur & Vidarbha, Maharashtra (Nov – Mar & Monsoon Mrig Crop).
+- [Allahabad Safeda Guava](https://www.fruitflex.in/fruits/indian/allahabad-safeda-guava): Prayagraj Belt & Karnataka Farms (October – March).
+- [Kalipatti Sapota (Chiku)](https://www.fruitflex.in/fruits/indian/kalipatti-sapota): Gholvad (Maharashtra) & Karnataka (November – April).
+- [Balanagar Custard Apple](https://www.fruitflex.in/fruits/indian/balanagar-custard-apple): Telangana & Karnataka Deccan Belts (September – November).
+- [Red Lady Papaya](https://www.fruitflex.in/fruits/indian/red-lady-papaya): Karnataka & Andhra Farms (Year-round).
+- [Nendran Banana](https://www.fruitflex.in/fruits/indian/nendran-banana): Kerala & Coastal Karnataka (Year-round).
+- [Mosambi (Sweet Lime)](https://www.fruitflex.in/fruits/indian/mosambi): Marathwada & Andhra Belts (August – March).
+- [Indian Pomelo (Chakotra)](https://www.fruitflex.in/fruits/indian/indian-pomelo): Devanahalli, Karnataka & North East (September – December).
+
+## Rare Indian & Regional Fruits
+- [Rare Indian Category Hub (26 Varieties)](https://www.fruitflex.in/fruits/rare-indian): All 26 rare regional Indian fruits.
+- [Ramphal (Bull's Heart)](https://www.fruitflex.in/fruits/rare-indian/ramphal): Western Ghats, Karnataka & Konkan (July – October).
+- [Lakshman Phal (Soursop)](https://www.fruitflex.in/fruits/rare-indian/lakshman-phal-soursop): Coastal Karnataka, Kerala & Konkan (August – January).
+- [Mangosteen (India-Grown)](https://www.fruitflex.in/fruits/rare-indian/mangosteen): Nilgiris, Wayanad & Courtallam Hills (June – September).
+- [Durian (India-Grown Rare)](https://www.fruitflex.in/fruits/rare-indian/durian): Nilgiris, Kanyakumari & Kerala Estates (June – September).
+
+## Exotic & Imported Fruits
+- [Exotic Category Hub (61 Varieties)](https://www.fruitflex.in/fruits/exotic): All 61 exotic tropicals, stone fruits, berries & citrus.
+- [Red Dragon Fruit](https://www.fruitflex.in/fruits/exotic/red-dragon-fruit): Karnataka, Gujarat & Imports (June – Nov (India) / Year-round).
+- [White Dragon Fruit](https://www.fruitflex.in/fruits/exotic/white-dragon-fruit): Karnataka & Maharashtra Farms (June – Nov / Year-round).
+- [Hass Avocado (Imported)](https://www.fruitflex.in/fruits/exotic/hass-avocado): Peru, Chile, Tanzania & New Zealand (Year-round Seasonal Origins).
+- [Green Kiwi](https://www.fruitflex.in/fruits/exotic/green-kiwi): New Zealand, Chile & Himachal Hills (Year-round).
+
+## Seasonal Fruits
+- [Seasonal Melons & Fruits Hub (13 Varieties)](https://www.fruitflex.in/fruits/seasonal): Muskmelon, Honeydew, Seedless Black & Kiran Watermelon, Queen/Kew Pineapple & Mahabaleshwar Strawberry.
+
+## Minimal Cut Fruit (Yelahanka / Bengaluru)
+- [Minimal Cut Fruit Hub (9 SKUs)](https://www.fruitflex.in/cut-fruit): Plain chilled cut-fruit tubs (no salads, no sprouts, no added sugar, salt or chaat masala).
+- [Minimal Cut Papaya](https://www.fruitflex.in/cut-fruit/minimal-cut-papaya): 200g / 300g · Cubes.
+- [Minimal Cut Pineapple](https://www.fruitflex.in/cut-fruit/minimal-cut-pineapple): 200g / 300g · Chunks (core removed).
+- [Minimal Cut Watermelon](https://www.fruitflex.in/cut-fruit/minimal-cut-watermelon): 250g / 400g · Cubes (rind removed).
+- [Minimal Cut Muskmelon](https://www.fruitflex.in/cut-fruit/minimal-cut-muskmelon): 200g / 300g · Cubes (seeds & rind removed).
+- [Minimal Cut Seasonal Mix](https://www.fruitflex.in/cut-fruit/minimal-cut-seasonal-mix): 250g / 400g · Mixed clean cubes.
+- [Minimal Cut Duo Tub](https://www.fruitflex.in/cut-fruit/minimal-cut-duo-tub): 2 × 200g · Paired single-fruit tubs.
+
+## Comparisons, Learn & Bengaluru 24h Delivery
+- [Alphonso vs. Kesar Mango](https://www.fruitflex.in/compare/alphonso-vs-kesar)
+- [Sitaphal vs. Cherimoya](https://www.fruitflex.in/compare/sitaphal-vs-cherimoya)
+- [Ramphal vs. Lakshman Phal](https://www.fruitflex.in/compare/ramphal-vs-lakshman-phal)
+- [Whole Fruit vs. Minimal Cut Fruit](https://www.fruitflex.in/compare/whole-fruit-vs-minimal-cut-fruit)
+- [GI-Tagged Fruits of India](https://www.fruitflex.in/learn/gi-tagged-fruits-of-india)
+- [FAQ](https://www.fruitflex.in/learn/faq)
+- [All Bengaluru Delivery](https://www.fruitflex.in/delivery/bengaluru)
+- [Indiranagar](https://www.fruitflex.in/delivery/indiranagar) · [Koramangala](https://www.fruitflex.in/delivery/koramangala) · [Whitefield](https://www.fruitflex.in/delivery/whitefield) · [Jayanagar](https://www.fruitflex.in/delivery/jayanagar) · [Malleswaram](https://www.fruitflex.in/delivery/malleswaram) · [Yelahanka Hub](https://www.fruitflex.in/delivery/yelahanka-new-town)
